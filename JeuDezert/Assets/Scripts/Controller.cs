@@ -2,25 +2,36 @@ using UnityEngine;
 
 public class Controller : MonoBehaviour
 {
-
-    private Vector2 reset_pos;
+    Rigidbody2D rb;
+    
+    private float speed = 10f;
+    private GameObject camera;
+   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        reset_pos = transform.position;
+        rb = GetComponent<Rigidbody2D>();
+        camera = GameObject.Find("Main Camera");
+
+
+    }
+
+    private void Update()
+    {
         
+    
     }
 
     // Update is called once per frame
-    void Update()
+    void LateUpdate()
     {
 
-        Vector3 mouse_pos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        Vector2 mouseworldpoint = new Vector2(mouse_pos.x, mouse_pos.y);
-        
-        if (Input.GetMouseButton(0))
-        {
-            transform.position = mouseworldpoint;
-        }
+       
+        //Debug.Log("Controller Update" + JoystickController.input);
+        Vector2 direction = Vector2.up * JoystickController.input.y + Vector2.right * JoystickController.input.x;
+        rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
+        camera.transform.position = new Vector3(transform.position.x, transform.position.y, camera.transform.position.z);
+
+
     }
 }
