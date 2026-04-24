@@ -6,7 +6,8 @@ public class Controller : MonoBehaviour
     
     private float speed = 10f;
     private GameObject cam;
-   
+    [SerializeField] private Animator animator;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,7 +20,7 @@ public class Controller : MonoBehaviour
     private void Update()
     {
         
-    
+     
     }
 
     // Update is called once per frame
@@ -27,7 +28,7 @@ public class Controller : MonoBehaviour
     {
 
        
-        //Debug.Log("Controller Update" + JoystickController.input);
+        Debug.Log("Controller Update" + JoystickController.input);
         Vector2 direction = Vector2.up * JoystickController.input.y + Vector2.right * JoystickController.input.x;
         rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
         cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
