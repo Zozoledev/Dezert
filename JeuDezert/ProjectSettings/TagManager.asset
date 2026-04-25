@@ -50,6 +50,12 @@ TagManager:
   - name: House
     uniqueID: 1660852849
     locked: 0
+  - name: BackgroundHouse
+    uniqueID: 708071517
+    locked: 0
+  - name: InsideHouse
+    uniqueID: 3635348769
+    locked: 0
   - name: Player
     uniqueID: 2672547091
     locked: 0

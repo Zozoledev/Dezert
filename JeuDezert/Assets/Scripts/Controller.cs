@@ -1,21 +1,34 @@
 using System;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class Controller : MonoBehaviour
 {
-    Rigidbody2D rb;
-    
+
+    [Header("Movement")]
+    Rigidbody2D rb;    
     private float speed = 10f;
     private GameObject cam;
+
+
+    [Header("Animation")]
     [SerializeField] private Animator animator;
     private Vector2 lastInput;
     private bool wasMoving;
+
+    [Header("Teleportation")]
+    [SerializeField] private GameObject startPosition;
+    [SerializeField] private GameObject InsideHousePosition;
+
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         cam = GameObject.Find("Main Camera");
+        transform.position = startPosition.transform.position;
 
 
     }
@@ -53,11 +66,11 @@ public class Controller : MonoBehaviour
     {
 
 
-        Debug.Log("Controller Update" + JoystickController.input);
+        //Debug.Log("Controller Update" + JoystickController.input);
 
         Vector2 direction = Vector2.up * JoystickController.input.y + Vector2.right * JoystickController.input.x;
         rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
-        cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
+        //cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
         
 
     }
@@ -73,8 +86,15 @@ public class Controller : MonoBehaviour
 
     }
 
-   
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+       
+        if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
+
+    }
+
+
 
     // Update is called once per frame
-   
+
 }
