@@ -90,6 +90,7 @@ public class Controller : MonoBehaviour
     {
        
         if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
+        if (collision.gameObject.name == "ExitHouse") transform.position = startPosition.transform.position;
 
     }
 

@@ -56,6 +56,9 @@ TagManager:
   - name: InsideHouse
     uniqueID: 3635348769
     locked: 0
+  - name: ExitDoor
+    uniqueID: 3809477317
+    locked: 0
   - name: Player
     uniqueID: 2672547091
     locked: 0
