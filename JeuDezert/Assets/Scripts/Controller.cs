@@ -6,8 +6,8 @@ public class Controller : MonoBehaviour
 {
 
     [Header("Movement")]
-    Rigidbody2D rb;    
-    private float speed = 10f;
+    Rigidbody2D rb;
+    [SerializeField] private float speed;
     private GameObject cam;
 
 

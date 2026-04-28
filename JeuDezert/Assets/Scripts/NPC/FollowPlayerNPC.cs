@@ -1,0 +1,52 @@
+using Unity.VisualScripting;
+using UnityEngine;
+
+
+
+public class FollowPlayerNPC : MonoBehaviour
+{
+    [Header("Info Player")]
+    [SerializeField] private GameObject PlayerPosition;
+
+    [Header("INFO NPC")]
+    [SerializeField] private float speed;
+    [SerializeField] private Vector2 lastPosition;
+    [SerializeField] private Animator animator;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        animator = GetComponent<Animator>();
+        lastPosition = transform.position;
+    }
+
+    public Vector2 ForWalkingAnimation() { 
+       
+        Vector2 whereHeMoved = new Vector2 (0,0);
+
+        if (lastPosition.x > transform.position.x) whereHeMoved += new Vector2(-1,0);
+        else if (lastPosition.x < transform.position.x) whereHeMoved += new Vector2(1, 0); 
+     
+
+        if (lastPosition.y > transform.position.y) whereHeMoved += new Vector2(0, -1);
+        else if (lastPosition.y < transform.position.y) whereHeMoved += new Vector2(0, 1);
+       
+        return whereHeMoved;
+
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+       
+        transform.position = Vector2.MoveTowards(transform.position, new Vector2(PlayerPosition.transform.position.x, PlayerPosition.transform.position.y), speed * Time.deltaTime);
+
+        Vector2 whereHeMoved = ForWalkingAnimation();
+        animator.SetFloat("MovingX", whereHeMoved.x);
+        animator.SetFloat("MovingY", whereHeMoved.y);
+        Debug.Log(whereHeMoved);
+
+        lastPosition = transform.position;
+    }
+}
