@@ -18,6 +18,7 @@ public class FollowPlayerNPC : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         lastPosition = transform.position;
+        PlayerPosition = GameObject.Find("Player");
     }
 
     public Vector2 ForWalkingAnimation() { 
@@ -45,7 +46,7 @@ public class FollowPlayerNPC : MonoBehaviour
         Vector2 whereHeMoved = ForWalkingAnimation();
         animator.SetFloat("MovingX", whereHeMoved.x);
         animator.SetFloat("MovingY", whereHeMoved.y);
-        Debug.Log(whereHeMoved);
+        //Debug.Log(whereHeMoved);
 
         lastPosition = transform.position;
     }
