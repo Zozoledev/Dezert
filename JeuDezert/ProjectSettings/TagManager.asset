@@ -59,6 +59,9 @@ TagManager:
   - name: ExitDoor
     uniqueID: 3809477317
     locked: 0
+  - name: Etabli
+    uniqueID: 3366163235
+    locked: 0
   - name: Player
     uniqueID: 2672547091
     locked: 0
