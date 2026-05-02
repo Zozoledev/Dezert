@@ -28,18 +28,56 @@ public class UiUpgrade : MonoBehaviour
 
     }
 
+    private void OnEnable()
+    {
+        if (upgradeUI == null) { 
+            upgradeUI = GetComponent<UIDocument>();
+        }
+
+        var root = upgradeUI.rootVisualElement;
+        
+        upgradeDMG = root.Q<Button>("DamageUpgrade");
+        exit = root.Q<Button>("Exit");
+
+        if (upgradeUI != null)
+        {
+            upgradeDMG.clicked += upgradeDMGfunct;
+        }
+
+        if (exit != null)
+        {
+            exit.clicked += exitfunct;
+        }
+       
+    }
+
+    private void OnDisable()
+    {
+        if (upgradeUI != null)
+        {
+            upgradeDMG.clicked -= upgradeDMGfunct;
+        }
+
+        if (exit != null)
+        {
+            exit.clicked -= exitfunct;
+        }
+    }
+
     private void upgradeDMGfunct()
     {
         Debug.Log("BUTTON CLICKED");
     }
 
-    private void exitfunct()
+    public void exitfunct()
     {
         upgradeUIGameObject.SetActive(false);
+        Controller.canMove = true;
     }
     // Update is called once per frame
     void Update()
     {
-        
+      
+
     }
 }

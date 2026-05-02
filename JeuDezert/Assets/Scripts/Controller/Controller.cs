@@ -9,6 +9,7 @@ public class Controller : MonoBehaviour
     Rigidbody2D rb;
     [SerializeField] private float speed;
     private GameObject cam;
+    public static bool canMove = true;
 
 
     [Header("Animation")]
@@ -22,6 +23,7 @@ public class Controller : MonoBehaviour
 
     [Header("MENU")]
     [SerializeField] private GameObject menuUpgrade;
+    [SerializeField] private GameObject cursor;
 
 
 
@@ -32,6 +34,7 @@ public class Controller : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         cam = GameObject.Find("Main Camera");
         transform.position = startPosition.transform.position;
+        cursor = GameObject.Find("CURSOR");
 
 
     }
@@ -61,20 +64,32 @@ public class Controller : MonoBehaviour
 
         }
 
+        if (!canMove)
+        {
+            transform.position = InsideHousePosition.transform.position;
+        }
+
         lastInput = new Vector2(JoystickController.input.x, JoystickController.input.y);
 
     }
 
-    void LateUpdate()
+    void FixedUpdate()
     {
 
 
         //Debug.Log("Controller Update" + JoystickController.input);
 
-        Vector2 direction = Vector2.up * JoystickController.input.y + Vector2.right * JoystickController.input.x;
-        rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
-        //cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
-        
+        if (!canMove)
+        {
+            return;
+
+        }
+
+                
+            Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
+            rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
+            //cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
+      
 
     }
 
@@ -94,7 +109,12 @@ public class Controller : MonoBehaviour
        
         if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
         if (collision.gameObject.name == "ExitHouse") transform.position = startPosition.transform.position;
-        if (collision.gameObject.name == "Etablie") menuUpgrade.SetActive(true);
+        if (collision.gameObject.name == "Etablie") {
+            menuUpgrade.SetActive(true);
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0;
+            canMove = false;
+        }
 
     }
 
