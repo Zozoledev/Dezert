@@ -73,6 +73,7 @@ public class UiUpgrade : MonoBehaviour
     {
         upgradeUIGameObject.SetActive(false);
         Controller.canMove = true;
+        JoystickController.input = Vector3.zero;
     }
     // Update is called once per frame
     void Update()

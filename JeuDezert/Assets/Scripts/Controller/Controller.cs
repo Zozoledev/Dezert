@@ -14,8 +14,9 @@ public class Controller : MonoBehaviour
 
     [Header("Animation")]
     [SerializeField] private Animator animator;
-    private Vector2 lastInput;
-    private bool wasMoving;
+    [SerializeField]private Vector2 lastInput;
+    [SerializeField]private bool wasMoving;
+    public static bool pressAttack;
 
     [Header("Teleportation")]
     [SerializeField] private GameObject startPosition;
@@ -81,13 +82,19 @@ public class Controller : MonoBehaviour
 
         if (!canMove)
         {
-            return;
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0;
+            canMove = false;
+            JoystickController.input = Vector3.zero;
+
+        }else{
+            Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
+            rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
 
         }
 
                 
-            Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
-            rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
+            
             //cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
       
 
@@ -109,12 +116,9 @@ public class Controller : MonoBehaviour
        
         if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
         if (collision.gameObject.name == "ExitHouse") transform.position = startPosition.transform.position;
-        if (collision.gameObject.name == "Etablie") {
-            menuUpgrade.SetActive(true);
-            rb.linearVelocity = Vector2.zero;
-            rb.angularVelocity = 0;
-            canMove = false;
-        }
+        if (collision.gameObject.name == "Etablie") menuUpgrade.SetActive(true);
+            
+        
 
     }
 

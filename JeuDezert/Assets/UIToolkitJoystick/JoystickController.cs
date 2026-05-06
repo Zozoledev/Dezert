@@ -35,10 +35,21 @@ public class JoystickController : MonoBehaviour
         joystickKnob.style.transformOrigin = new TransformOrigin(Length.Percent(100), 0, 0);
 
         root.styleSheets.Add(joystickUSS); // add joystick uss file to root, it is needed to apply joystick styles
-        root.Insert(0, joystickTouchArea); // add joystick touchable node to root
+        root.Insert(0, joystickUI); // add full joystick UI (touch area + button) to root
+
+        Button attackButton = joystickUI.Q<Button>("AttackButton");
+        if (attackButton != null)
+        {
+            attackButton.RegisterCallback<PointerDownEvent>(evt => evt.StopPropagation());
+            attackButton.RegisterCallback<PointerMoveEvent>(evt => evt.StopPropagation());
+            attackButton.RegisterCallback<PointerUpEvent>(evt => evt.StopPropagation());
+            attackButton.RegisterCallback<PointerLeaveEvent>(evt => evt.StopPropagation());
+        }
 
         joystickTouchArea.RegisterCallback<PointerDownEvent>((ev) =>
         {
+            if (ev.target != joystickTouchArea)
+                return;
             ShowJoystick(ev);
         });
 
