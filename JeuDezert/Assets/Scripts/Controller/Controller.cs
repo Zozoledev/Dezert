@@ -5,11 +5,11 @@ using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal.Internal;
 
 
+
 public class Controller : MonoBehaviour
 {
 
-    [Header("Movement")]
-    
+    [Header("Movement")]  
     [SerializeField] private float speed;
     Rigidbody2D rb;
     private GameObject cam;
@@ -17,14 +17,10 @@ public class Controller : MonoBehaviour
     public InputActionReference moveAction;
     [SerializeField] private Vector2 direction = Vector2.zero;
     
-    [Header("DEBUG")]
-    [SerializeField] private bool debugButtonPress = false;
-
-
     [Header("Animation")]
     [SerializeField] private Animator animator;
     [SerializeField]private Vector2 lastInput;
-    [SerializeField]private bool wasMoving;
+    [SerializeField]private bool isMoving;
     public static bool pressAttack;
 
     [Header("Teleportation")]
@@ -50,10 +46,12 @@ public class Controller : MonoBehaviour
     }
 
     private void OnEnable()
-    {
+    {       
+
         moveAction.action.performed += OnMoveActionPerfomed;
         moveAction.action.canceled += OnMoveActionCanceled;
         moveAction.action.Enable();
+        
     }
 
     private void OnDisable()
@@ -65,15 +63,21 @@ public class Controller : MonoBehaviour
 
     private void OnMoveActionCanceled(InputAction.CallbackContext context)
     {
+        Vector2 lastDirectionRound = ReturnLastPositionForAnimation(lastInput);
         direction = Vector2.zero;
-        debugButtonPress = false;
+        isMoving = false;
+
+        animator.SetFloat("LastInputX", lastDirectionRound.x);
+        animator.SetFloat("LastInputY", lastDirectionRound.y);
+        animator.SetBool("isMoving", false);
+        
     }
 
     private void OnMoveActionPerfomed(InputAction.CallbackContext context)
     {
         direction = context.ReadValue<Vector2>();
         //Debug.Log("DIRECTION = " + direction );
-        debugButtonPress = true;
+        isMoving = true;
         
 
         
@@ -81,12 +85,18 @@ public class Controller : MonoBehaviour
 
     private void Update()
     {
-        Debug.Log("CHECK DEBUG BUTTON = " + debugButtonPress + " AND DIRECTION = " + direction);
-        if (!canMove)
+        
+        if (isMoving)
         {
-            transform.position = InsideHousePosition.transform.position;
+            Vector2 directionRound = ReturnLastPositionForAnimation(direction);
+            animator.SetFloat("InputX", directionRound.x);
+            animator.SetFloat("InputY", directionRound.y);
+            animator.SetBool("isMoving", true);
         }
-
+        else
+        {
+            
+        }
         if (direction != Vector2.zero)
         {
             rb.MovePosition(rb.position + direction * speed * Time.deltaTime);
@@ -98,28 +108,6 @@ public class Controller : MonoBehaviour
 
     void FixedUpdate()
     {
-
-
-        //Debug.Log("Controller Update" + JoystickController.input);
-
-        // if (!canMove)
-        // {
-        //     rb.linearVelocity = Vector2.zero;
-        //     rb.angularVelocity = 0;
-        //     canMove = false;
-        //     JoystickController.input = Vector3.zero;
-
-        // }else{
-        //     Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
-        //     rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
-
-        // }
-
-       
-
-                
-            
-            //cam.transform.position = new Vector3(transform.position.x, transform.position.y, cam.transform.position.z);
       
 
     }
@@ -140,7 +128,12 @@ public class Controller : MonoBehaviour
        
         if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
         if (collision.gameObject.name == "ExitHouse") transform.position = startPosition.transform.position;
-        if (collision.gameObject.name == "Etablie") menuUpgrade.SetActive(true);
+        if (collision.gameObject.name == "Etablie")
+        {
+            menuUpgrade.SetActive(true);
+            transform.position = InsideHousePosition.transform.position;
+
+        } 
             
         
 
