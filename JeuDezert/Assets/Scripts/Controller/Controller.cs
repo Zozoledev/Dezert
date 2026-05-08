@@ -1,15 +1,24 @@
 using System;
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal.Internal;
+
 
 public class Controller : MonoBehaviour
 {
 
     [Header("Movement")]
-    Rigidbody2D rb;
+    
     [SerializeField] private float speed;
+    Rigidbody2D rb;
     private GameObject cam;
     public static bool canMove = true;
+    public InputActionReference moveAction;
+    [SerializeField] private Vector2 direction = Vector2.zero;
+    
+    [Header("DEBUG")]
+    [SerializeField] private bool debugButtonPress = false;
 
 
     [Header("Animation")]
@@ -40,37 +49,50 @@ public class Controller : MonoBehaviour
 
     }
 
+    private void OnEnable()
+    {
+        moveAction.action.performed += OnMoveActionPerfomed;
+        moveAction.action.canceled += OnMoveActionCanceled;
+        moveAction.action.Enable();
+    }
+
+    private void OnDisable()
+    {
+        moveAction.action.performed -= OnMoveActionPerfomed;
+        moveAction.action.canceled -= OnMoveActionCanceled;
+        moveAction.action.Disable();
+    }
+
+    private void OnMoveActionCanceled(InputAction.CallbackContext context)
+    {
+        direction = Vector2.zero;
+        debugButtonPress = false;
+    }
+
+    private void OnMoveActionPerfomed(InputAction.CallbackContext context)
+    {
+        direction = context.ReadValue<Vector2>();
+        //Debug.Log("DIRECTION = " + direction );
+        debugButtonPress = true;
+        
+
+        
+    }
+
     private void Update()
     {
-        if (JoystickController.input.y > 0 || JoystickController.input.x > 0 || JoystickController.input.y < 0 || JoystickController.input.x < 0)
-        {
-            animator.SetBool("isMoving", true);
-            wasMoving = true;
-            Vector2 actualPositionAnimation = ReturnLastPositionForAnimation(JoystickController.input);
-            animator.SetFloat("InputX", actualPositionAnimation.x);
-            animator.SetFloat("InputY", actualPositionAnimation.y);
-
-        }
-        else
-        {
-            if (wasMoving)
-            {
-                animator.SetBool("isMoving", false);
-                Vector2 formovement = ReturnLastPositionForAnimation(lastInput);
-                animator.SetFloat("LastInputX", formovement.x);
-                animator.SetFloat("LastInputY", formovement.y);
-                wasMoving = false;
-            }
-
-
-        }
-
+        Debug.Log("CHECK DEBUG BUTTON = " + debugButtonPress + " AND DIRECTION = " + direction);
         if (!canMove)
         {
             transform.position = InsideHousePosition.transform.position;
         }
 
-        lastInput = new Vector2(JoystickController.input.x, JoystickController.input.y);
+        if (direction != Vector2.zero)
+        {
+            rb.MovePosition(rb.position + direction * speed * Time.deltaTime);
+        }
+
+        lastInput = direction;
 
     }
 
@@ -80,18 +102,20 @@ public class Controller : MonoBehaviour
 
         //Debug.Log("Controller Update" + JoystickController.input);
 
-        if (!canMove)
-        {
-            rb.linearVelocity = Vector2.zero;
-            rb.angularVelocity = 0;
-            canMove = false;
-            JoystickController.input = Vector3.zero;
+        // if (!canMove)
+        // {
+        //     rb.linearVelocity = Vector2.zero;
+        //     rb.angularVelocity = 0;
+        //     canMove = false;
+        //     JoystickController.input = Vector3.zero;
 
-        }else{
-            Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
-            rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
+        // }else{
+        //     Vector2 direction = new Vector2(JoystickController.input.x, JoystickController.input.y);
+        //     rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
 
-        }
+        // }
+
+       
 
                 
             
