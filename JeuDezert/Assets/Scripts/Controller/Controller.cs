@@ -16,12 +16,14 @@ public class Controller : MonoBehaviour
     public static bool canMove = true;
     public InputActionReference moveAction;
     [SerializeField] private Vector2 direction = Vector2.zero;
+
+
     
     [Header("Animation")]
     [SerializeField] private Animator animator;
     [SerializeField]private Vector2 lastInput;
     [SerializeField]private bool isMoving;
-    public static bool pressAttack;
+    public static bool pressAttack = false;
 
     [Header("Teleportation")]
     [SerializeField] private GameObject startPosition;
@@ -41,6 +43,8 @@ public class Controller : MonoBehaviour
         cam = GameObject.Find("Main Camera");
         transform.position = startPosition.transform.position;
         cursor = GameObject.Find("CURSOR");
+
+        pressAttack = false;
 
 
     }
@@ -93,16 +97,15 @@ public class Controller : MonoBehaviour
             animator.SetFloat("InputY", directionRound.y);
             animator.SetBool("isMoving", true);
         }
-        else
-        {
-            
-        }
+        animator.SetBool("isAttacking", pressAttack);
         if (direction != Vector2.zero)
         {
             rb.MovePosition(rb.position + direction * speed * Time.deltaTime);
         }
 
         lastInput = direction;
+        
+      
 
     }
 
@@ -115,10 +118,10 @@ public class Controller : MonoBehaviour
     private Vector2 ReturnLastPositionForAnimation(Vector2 modifying)
     {
         Vector2 areturn = new Vector2(0, 0);
-        if (modifying.x > 0.10) areturn += new Vector2(1, 0);
-        if (modifying.y > 0.10) areturn += new Vector2(0, 1);
-        if (modifying.x < -0.10) areturn += new Vector2(-1, 0);
-        if (modifying.y < -0.10) areturn += new Vector2(0, -1);
+        if (modifying.x > 0.30) areturn += new Vector2(1, 0);
+        if (modifying.y > 0.30) areturn += new Vector2(0, 1);
+        if (modifying.x < -0.30) areturn += new Vector2(-1, 0);
+        if (modifying.y < -0.30) areturn += new Vector2(0, -1);
         return areturn;
 
     }
