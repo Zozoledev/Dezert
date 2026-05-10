@@ -24,7 +24,7 @@ public class DetectButtonAttack : MonoBehaviour
         var root = uidocumentButton.rootVisualElement;
         attackbutton = root.Q<Button>("ATTACK");
         attackbutton.clicked += PressButton;
-        attackbutton.RegisterCallback<PointerUpEvent>(ReleaseButton);
+        
 
 
 
@@ -41,15 +41,22 @@ public class DetectButtonAttack : MonoBehaviour
     
         Debug.Log("YOU ARE PRESSING BUTTON + " + i);
         i++;
-        Controller.pressAttack = true;
+        if (!Controller.pressAttack) // Évite de relancer si déjà en attaque
+        {
+            Controller.pressAttack = true;
+            StartCoroutine(ResetAttackAfterAnimation());
+        }
     }
 
-
-    void ReleaseButton(PointerUpEvent evt)
+    private System.Collections.IEnumerator ResetAttackAfterAnimation()
     {
+        // Attendre la durée de l'animation (remplacez 1f par la durée réelle de votre animation)
         
+        yield return new WaitForSeconds(0.5f); // Ajustez selon la longueur de l'animation
         Controller.pressAttack = false;
     }
+
+
 
     // Update is called once per frame
     void Update()

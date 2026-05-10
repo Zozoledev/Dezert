@@ -103,6 +103,16 @@ public class Controller : MonoBehaviour
             rb.MovePosition(rb.position + direction * speed * Time.deltaTime);
         }
 
+        if (pressAttack)
+        {
+            transform.GetChild(0).localScale = new Vector3(2.5f, 2.5f, 1f);
+
+        }
+        else
+        {
+            transform.GetChild(0).localScale = new Vector3(13f, 13f, 1f);
+        }
+
         lastInput = direction;
         
       
