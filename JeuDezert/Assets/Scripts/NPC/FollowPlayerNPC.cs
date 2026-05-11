@@ -13,12 +13,21 @@ public class FollowPlayerNPC : MonoBehaviour
     [SerializeField] private Vector2 lastPosition;
     [SerializeField] private Animator animator;
 
+    [Header("Gameplay")]
+    public float life = 20f;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         animator = GetComponent<Animator>();
         lastPosition = transform.position;
         PlayerPosition = GameObject.Find("Player");
+    }
+
+    public void GettingTouch()
+    {
+        life -= Controller.damage;
     }
 
     public Vector2 ForWalkingAnimation() { 
@@ -49,5 +58,7 @@ public class FollowPlayerNPC : MonoBehaviour
         //Debug.Log(whereHeMoved);
 
         lastPosition = transform.position;
+
+        if(life <= 0f) Destroy(transform.gameObject);
     }
 }

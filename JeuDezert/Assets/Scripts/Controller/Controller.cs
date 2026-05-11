@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal.Internal;
+using Unity.VisualScripting;
 
 
 
@@ -16,8 +17,6 @@ public class Controller : MonoBehaviour
     public static bool canMove = true;
     public InputActionReference moveAction;
     [SerializeField] private Vector2 direction = Vector2.zero;
-
-
     
     [Header("Animation")]
     [SerializeField] private Animator animator;
@@ -32,6 +31,9 @@ public class Controller : MonoBehaviour
     [Header("MENU")]
     [SerializeField] private GameObject menuUpgrade;
     [SerializeField] private GameObject cursor;
+
+    [Header("Gameplay")]
+    public static float damage = 30f;
 
 
 
