@@ -35,6 +35,8 @@ public class Controller : MonoBehaviour
     [Header("Gameplay")]
     public static float damage = 30f;
 
+    public static bool test = false ;
+
 
 
 
@@ -47,6 +49,8 @@ public class Controller : MonoBehaviour
         cursor = GameObject.Find("CURSOR");
 
         pressAttack = false;
+
+        test = false;
 
 
     }
@@ -85,6 +89,7 @@ public class Controller : MonoBehaviour
         //Debug.Log("DIRECTION = " + direction );
         isMoving = true;
         
+        test = true;
 
         
     }
