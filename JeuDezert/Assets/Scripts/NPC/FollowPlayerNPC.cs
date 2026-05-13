@@ -15,6 +15,8 @@ public class FollowPlayerNPC : MonoBehaviour
 
     [Header("Gameplay")]
     public float life = 20f;
+    private Bar healthbar;
+    
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,11 +25,14 @@ public class FollowPlayerNPC : MonoBehaviour
         animator = GetComponent<Animator>();
         lastPosition = transform.position;
         PlayerPosition = GameObject.Find("Player");
+        healthbar = GetComponentInChildren<Bar>();
+        
     }
 
     public void GettingTouch()
     {
         life -= Controller.damage;
+        healthbar.Change(-(int)Controller.damage);
     }
 
     public Vector2 ForWalkingAnimation() { 

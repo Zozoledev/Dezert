@@ -25,6 +25,9 @@ public class Bar : MonoBehaviour
     void Start()
     {
         _fullWidth = _topBar.rect.width;
+        FollowPlayerNPC attribute = GetComponentInParent<FollowPlayerNPC>();
+        MaxValue = (int)attribute.life;
+        Value = MaxValue;
 
     }
     public void Change(int amount)
@@ -39,21 +42,7 @@ public class Bar : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            Change(20);
-            Debug.Log("Clic gauche! Value = " + Value);
-        }
-
-        // Test alternatif pour le clic droit
-        if (Controller.test)
-        {
-            Change(-20);
-            Debug.Log("Clic droit (KeyCode)! Value = " + Value);
-            Controller.test = false;
-        }
-
-               
+        
     }
 
     private IEnumerator AdjustBarWidth(int amount){

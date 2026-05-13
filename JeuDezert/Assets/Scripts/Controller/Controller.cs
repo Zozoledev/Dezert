@@ -33,7 +33,7 @@ public class Controller : MonoBehaviour
     [SerializeField] private GameObject cursor;
 
     [Header("Gameplay")]
-    public static float damage = 30f;
+    public static float damage = 10f;
 
     public static bool test = false ;
 

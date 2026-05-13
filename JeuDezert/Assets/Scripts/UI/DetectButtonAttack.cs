@@ -7,7 +7,7 @@ public class DetectButtonAttack : MonoBehaviour
     [Header("GET COMPONENT")]
     [SerializeField] private UIDocument uidocumentButton;
     [SerializeField] private Button attackbutton;
-    private int i = 0;
+  
 
    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -39,8 +39,8 @@ public class DetectButtonAttack : MonoBehaviour
     void PressButton()
     {
     
-        Debug.Log("YOU ARE PRESSING BUTTON + " + i);
-        i++;
+        //Debug.Log("YOU ARE PRESSING BUTTON + " + i);
+        //i++;
         if (!Controller.pressAttack) // Évite de relancer si déjà en attaque
         {
             Controller.pressAttack = true;
