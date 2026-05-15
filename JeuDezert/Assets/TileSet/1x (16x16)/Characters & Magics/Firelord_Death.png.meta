@@ -1,0 +1,4407 @@
+fileFormatVersion: 2
+guid: f4929bc20752e6e4ea6bca49ffe4f038
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5438675160017081561
+    second: Firelord_Death_0
+  - first:
+      213: -1465484243423760662
+    second: Firelord_Death_1
+  - first:
+      213: 2231727150648578989
+    second: Firelord_Death_2
+  - first:
+      213: -4935768176041027690
+    second: Firelord_Death_3
+  - first:
+      213: -6929718575919730224
+    second: Firelord_Death_4
+  - first:
+      213: -4249620037978069090
+    second: Firelord_Death_5
+  - first:
+      213: 1272961713979900568
+    second: Firelord_Death_6
+  - first:
+      213: 5413417846300880138
+    second: Firelord_Death_7
+  - first:
+      213: -5958911517476314483
+    second: Firelord_Death_8
+  - first:
+      213: 498821520881666863
+    second: Firelord_Death_9
+  - first:
+      213: -7628240075297022111
+    second: Firelord_Death_10
+  - first:
+      213: 571096312044905598
+    second: Firelord_Death_11
+  - first:
+      213: 289533073652089717
+    second: Firelord_Death_12
+  - first:
+      213: 1247149643493070344
+    second: Firelord_Death_13
+  - first:
+      213: -2495253923376512028
+    second: Firelord_Death_14
+  - first:
+      213: 559128413482260642
+    second: Firelord_Death_15
+  - first:
+      213: 3827910114540082714
+    second: Firelord_Death_16
+  - first:
+      213: -576639978623219538
+    second: Firelord_Death_17
+  - first:
+      213: -7271696310419404955
+    second: Firelord_Death_18
+  - first:
+      213: 2657368639071136484
+    second: Firelord_Death_19
+  - first:
+      213: 4129802793154911723
+    second: Firelord_Death_20
+  - first:
+      213: -1843749422687190282
+    second: Firelord_Death_21
+  - first:
+      213: 8029929092640048156
+    second: Firelord_Death_22
+  - first:
+      213: -1651768770584669315
+    second: Firelord_Death_23
+  - first:
+      213: -6913591835565608181
+    second: Firelord_Death_24
+  - first:
+      213: -5612834455459150696
+    second: Firelord_Death_25
+  - first:
+      213: 4296774257995161706
+    second: Firelord_Death_26
+  - first:
+      213: 637485323867073852
+    second: Firelord_Death_27
+  - first:
+      213: 8300777957588645992
+    second: Firelord_Death_28
+  - first:
+      213: 2939595087040466056
+    second: Firelord_Death_29
+  - first:
+      213: 458006464785936010
+    second: Firelord_Death_30
+  - first:
+      213: -7073157002930579285
+    second: Firelord_Death_31
+  - first:
+      213: 108086597317137004
+    second: Firelord_Death_32
+  - first:
+      213: 7982519149849513006
+    second: Firelord_Death_33
+  - first:
+      213: 8950270064787007682
+    second: Firelord_Death_34
+  - first:
+      213: 791602044921961193
+    second: Firelord_Death_35
+  - first:
+      213: 594685387823945217
+    second: Firelord_Death_36
+  - first:
+      213: 6546527468017006267
+    second: Firelord_Death_37
+  - first:
+      213: 8751742131807432326
+    second: Firelord_Death_38
+  - first:
+      213: -8092073077377705107
+    second: Firelord_Death_39
+  - first:
+      213: 6493813784767363018
+    second: Firelord_Death_40
+  - first:
+      213: -2203240613431508307
+    second: Firelord_Death_41
+  - first:
+      213: -8978060711474704949
+    second: Firelord_Death_42
+  - first:
+      213: 5649506884907267718
+    second: Firelord_Death_43
+  - first:
+      213: -9000391831902932899
+    second: Firelord_Death_44
+  - first:
+      213: 4313039857799452565
+    second: Firelord_Death_45
+  - first:
+      213: 446696552976441854
+    second: Firelord_Death_46
+  - first:
+      213: -183125335822125413
+    second: Firelord_Death_47
+  - first:
+      213: 3196719295011683533
+    second: Firelord_Death_48
+  - first:
+      213: -6719554308022487345
+    second: Firelord_Death_49
+  - first:
+      213: -2680436047549495818
+    second: Firelord_Death_50
+  - first:
+      213: 3467020407394491100
+    second: Firelord_Death_51
+  - first:
+      213: 8634366698183899057
+    second: Firelord_Death_52
+  - first:
+      213: 2094349086026299162
+    second: Firelord_Death_53
+  - first:
+      213: 5558788857002721349
+    second: Firelord_Death_54
+  - first:
+      213: -615123325487541008
+    second: Firelord_Death_55
+  - first:
+      213: 488223112599510060
+    second: Firelord_Death_56
+  - first:
+      213: 4285665428718086572
+    second: Firelord_Death_57
+  - first:
+      213: -5045473271620373264
+    second: Firelord_Death_58
+  - first:
+      213: 7376418693059168144
+    second: Firelord_Death_59
+  - first:
+      213: -1542439921273129599
+    second: Firelord_Death_60
+  - first:
+      213: 6622668775242569407
+    second: Firelord_Death_61
+  - first:
+      213: 8607414108580168093
+    second: Firelord_Death_62
+  - first:
+      213: -9165201069126133678
+    second: Firelord_Death_63
+  - first:
+      213: 8605071718922736820
+    second: Firelord_Death_64
+  - first:
+      213: 4808871994507157169
+    second: Firelord_Death_65
+  - first:
+      213: -7374738073720441872
+    second: Firelord_Death_66
+  - first:
+      213: 1751070623535819470
+    second: Firelord_Death_67
+  - first:
+      213: -1872633438273054989
+    second: Firelord_Death_68
+  - first:
+      213: 4524759615538313046
+    second: Firelord_Death_69
+  - first:
+      213: 6411252717208721926
+    second: Firelord_Death_70
+  - first:
+      213: -4119290567332762984
+    second: Firelord_Death_71
+  - first:
+      213: -2092085925114034445
+    second: Firelord_Death_72
+  - first:
+      213: 8346252452596437855
+    second: Firelord_Death_73
+  - first:
+      213: -3241200314232148535
+    second: Firelord_Death_74
+  - first:
+      213: -6679063016468505775
+    second: Firelord_Death_75
+  - first:
+      213: -4570057143042519544
+    second: Firelord_Death_76
+  - first:
+      213: -6826017832268620600
+    second: Firelord_Death_77
+  - first:
+      213: 2733167217966639122
+    second: Firelord_Death_78
+  - first:
+      213: 7521117636974822942
+    second: Firelord_Death_79
+  - first:
+      213: 1124152135921204948
+    second: Firelord_Death_80
+  - first:
+      213: -4279875723999293825
+    second: Firelord_Death_81
+  - first:
+      213: -9026618787752561072
+    second: Firelord_Death_82
+  - first:
+      213: 6543470777109438078
+    second: Firelord_Death_83
+  - first:
+      213: -434566757821496642
+    second: Firelord_Death_84
+  - first:
+      213: 9153375060217554381
+    second: Firelord_Death_85
+  - first:
+      213: -1748240069528211220
+    second: Firelord_Death_86
+  - first:
+      213: 4817970534113123301
+    second: Firelord_Death_87
+  - first:
+      213: -8420236064799503904
+    second: Firelord_Death_88
+  - first:
+      213: 5709283344565979292
+    second: Firelord_Death_89
+  - first:
+      213: 1319122155250537102
+    second: Firelord_Death_90
+  - first:
+      213: 4569269840129629753
+    second: Firelord_Death_91
+  - first:
+      213: 8005490116236439137
+    second: Firelord_Death_92
+  - first:
+      213: 4125662667751906607
+    second: Firelord_Death_93
+  - first:
+      213: -3122561212848523731
+    second: Firelord_Death_94
+  - first:
+      213: -7211975836350171350
+    second: Firelord_Death_95
+  - first:
+      213: 5666637787649014557
+    second: Firelord_Death_96
+  - first:
+      213: -3898213441801870162
+    second: Firelord_Death_97
+  - first:
+      213: -244194274022760290
+    second: Firelord_Death_98
+  - first:
+      213: 8744009428919634664
+    second: Firelord_Death_99
+  - first:
+      213: 2034085336136263324
+    second: Firelord_Death_100
+  - first:
+      213: -2418608577382687010
+    second: Firelord_Death_101
+  - first:
+      213: 6240614991217576950
+    second: Firelord_Death_102
+  - first:
+      213: 507565159865469840
+    second: Firelord_Death_103
+  - first:
+      213: 6033208120913032067
+    second: Firelord_Death_104
+  - first:
+      213: -5624626972078434147
+    second: Firelord_Death_105
+  - first:
+      213: 5122126587067187724
+    second: Firelord_Death_106
+  - first:
+      213: -40670125542694274
+    second: Firelord_Death_107
+  - first:
+      213: 5786144337775412689
+    second: Firelord_Death_108
+  - first:
+      213: -680507720029693001
+    second: Firelord_Death_109
+  - first:
+      213: -3194250493042637062
+    second: Firelord_Death_110
+  - first:
+      213: -4505343033696396666
+    second: Firelord_Death_111
+  - first:
+      213: -625033858024743029
+    second: Firelord_Death_112
+  - first:
+      213: -5489881577672496139
+    second: Firelord_Death_113
+  - first:
+      213: 7363834455137234185
+    second: Firelord_Death_114
+  - first:
+      213: -4519338911549725343
+    second: Firelord_Death_115
+  - first:
+      213: -8953205775811031964
+    second: Firelord_Death_116
+  - first:
+      213: 8298197725531397805
+    second: Firelord_Death_117
+  - first:
+      213: 3528058168583630958
+    second: Firelord_Death_118
+  - first:
+      213: 5269493154629160337
+    second: Firelord_Death_119
+  - first:
+      213: -4978853318032113522
+    second: Firelord_Death_120
+  - first:
+      213: -8928548924793970458
+    second: Firelord_Death_121
+  - first:
+      213: 8343344217283908662
+    second: Firelord_Death_122
+  - first:
+      213: -9172519812603295822
+    second: Firelord_Death_123
+  - first:
+      213: -8961384691384479355
+    second: Firelord_Death_124
+  - first:
+      213: 4734791362285976780
+    second: Firelord_Death_125
+  - first:
+      213: -7222420676477470444
+    second: Firelord_Death_126
+  - first:
+      213: 5493608835890446825
+    second: Firelord_Death_127
+  - first:
+      213: 5031811865532750381
+    second: Firelord_Death_128
+  - first:
+      213: -222412070418463692
+    second: Firelord_Death_129
+  - first:
+      213: 7412091704245733100
+    second: Firelord_Death_130
+  - first:
+      213: -2539773585878866818
+    second: Firelord_Death_131
+  - first:
+      213: 7662336765642725804
+    second: Firelord_Death_132
+  - first:
+      213: -474208254472791259
+    second: Firelord_Death_133
+  - first:
+      213: 4420360756583108110
+    second: Firelord_Death_134
+  - first:
+      213: -4155375198177098847
+    second: Firelord_Death_135
+  - first:
+      213: -6799269914899407969
+    second: Firelord_Death_136
+  - first:
+      213: 5380136235080978637
+    second: Firelord_Death_137
+  - first:
+      213: -5841384119583325685
+    second: Firelord_Death_138
+  - first:
+      213: -62529557688521479
+    second: Firelord_Death_139
+  - first:
+      213: 8502108198924178141
+    second: Firelord_Death_140
+  - first:
+      213: 4053666843137561658
+    second: Firelord_Death_141
+  - first:
+      213: 2624042327957055949
+    second: Firelord_Death_142
+  - first:
+      213: -5605241816006640524
+    second: Firelord_Death_143
+  - first:
+      213: 5517095405211867413
+    second: Firelord_Death_144
+  - first:
+      213: -93899582307409534
+    second: Firelord_Death_145
+  - first:
+      213: -5414480591477374556
+    second: Firelord_Death_146
+  - first:
+      213: -1017773772613748828
+    second: Firelord_Death_147
+  - first:
+      213: -7390545518407160275
+    second: Firelord_Death_148
+  - first:
+      213: 5607768442308798515
+    second: Firelord_Death_149
+  - first:
+      213: 5305108159618411842
+    second: Firelord_Death_150
+  - first:
+      213: -607530165574261335
+    second: Firelord_Death_151
+  - first:
+      213: -6405298837650229259
+    second: Firelord_Death_152
+  - first:
+      213: -1074755020381124223
+    second: Firelord_Death_153
+  - first:
+      213: 1407036022463105491
+    second: Firelord_Death_154
+  - first:
+      213: -6109166392515161071
+    second: Firelord_Death_155
+  - first:
+      213: -8138828861742383682
+    second: Firelord_Death_156
+  - first:
+      213: 4843168799265474894
+    second: Firelord_Death_157
+  - first:
+      213: -5662586601821195029
+    second: Firelord_Death_158
+  - first:
+      213: -3765764853908850473
+    second: Firelord_Death_159
+  - first:
+      213: -1057174989996369776
+    second: Firelord_Death_160
+  - first:
+      213: -1837332950089537439
+    second: Firelord_Death_161
+  - first:
+      213: 4162267766825418335
+    second: Firelord_Death_162
+  - first:
+      213: 3291783059997750696
+    second: Firelord_Death_163
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Firelord_Death_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d41f812e3e0a7b40800000000000000
+      internalID: 5438675160017081561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee6bc658dd89abe0800000000000000
+      internalID: -1465484243423760662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3d002f400b8fe10800000000000000
+      internalID: 2231727150648578989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_3
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6979565aef0a08bb0800000000000000
+      internalID: -4935768176041027690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_4
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1f0e0aba1b4df90800000000000000
+      internalID: -6929718575919730224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_5
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e976fe547115605c0800000000000000
+      internalID: -4249620037978069090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892c1763fe77aa110800000000000000
+      internalID: 1272961713979900568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_7
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d268589d2502b40800000000000000
+      internalID: 5413417846300880138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_8
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8227d8eb81bd4da0800000000000000
+      internalID: -5958911517476314483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_9
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bc876c78b2ce600800000000000000
+      internalID: 498821520881666863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_10
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 176
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f9582511c032690800000000000000
+      internalID: -7628240075297022111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 143
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74e8fbe111fce700800000000000000
+      internalID: 571096312044905598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_12
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57382c5ebc0a40400800000000000000
+      internalID: 289533073652089717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_13
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 143
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806d82a3ef3ce4110800000000000000
+      internalID: 1247149643493070344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_14
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 177
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e34eb0f6c31f5dd0800000000000000
+      internalID: -2495253923376512028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_15
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 169
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a81075645c62c700800000000000000
+      internalID: 559128413482260642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_16
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 170
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a165941d7f77f1530800000000000000
+      internalID: 3827910114540082714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_17
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 169
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8cfde9efc5ff7f0800000000000000
+      internalID: -576639978623219538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 174
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567cee69bbeb51b90800000000000000
+      internalID: -7271696310419404955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_19
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 165
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea2919a2bed0e420800000000000000
+      internalID: 2657368639071136484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 144
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed1a6e72c1005930800000000000000
+      internalID: 4129802793154911723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_21
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f206ed2bafa966e0800000000000000
+      internalID: -1843749422687190282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14826227f9007f60800000000000000
+      internalID: 8029929092640048156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_23
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 148
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73973afd0db319e0800000000000000
+      internalID: -1651768770584669315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 146
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b033217fadcfd00a0800000000000000
+      internalID: -6913591835565608181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_25
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 144
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894c8430dc43b12b0800000000000000
+      internalID: -5612834455459150696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_26
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 164
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6028df1c6531ab30800000000000000
+      internalID: 4296774257995161706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_27
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 172
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d2f96468dc8d800800000000000000
+      internalID: 637485323867073852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_28
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868b671b299423370800000000000000
+      internalID: 8300777957588645992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_29
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88cc782382a8bc820800000000000000
+      internalID: 2939595087040466056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_30
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 160
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ee56ef37a2b5600800000000000000
+      internalID: 458006464785936010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_31
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba891c75e2917dd90800000000000000
+      internalID: -7073157002930579285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_32
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 162
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6291160030008100800000000000000
+      internalID: 108086597317137004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_33
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 162
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c8883afda97ce60800000000000000
+      internalID: 7982519149849513006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_34
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 158
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8217f043fb53c70800000000000000
+      internalID: 8950270064787007682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_35
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 162
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eadb03add55cfa00800000000000000
+      internalID: 791602044921961193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_36
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 157
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1069c5e953fb04800800000000000000
+      internalID: 594685387823945217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_37
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6bd731c00f9da50800000000000000
+      internalID: 6546527468017006267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_38
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 161
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ea334a91f647970800000000000000
+      internalID: 8751742131807432326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_39
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b5666e86e23bf80800000000000000
+      internalID: -8092073077377705107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_40
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 143
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7f7964b39ae1a50800000000000000
+      internalID: 6493813784767363018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_41
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 143
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da283b9d5548c61e0800000000000000
+      internalID: -2203240613431508307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_42
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 129
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdc8a8c955876380800000000000000
+      internalID: -8978060711474704949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_43
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 128
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68675075494176e40800000000000000
+      internalID: 5649506884907267718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_44
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d503914a05f281380800000000000000
+      internalID: -9000391831902932899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_45
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 143
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597dc3236eefadb30800000000000000
+      internalID: 4313039857799452565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_46
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 121
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef16d82f52cf23600800000000000000
+      internalID: 446696552976441854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_47
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 100
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96b2f03a78657df0800000000000000
+      internalID: -183125335822125413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccfec903470d5c20800000000000000
+      internalID: 3196719295011683533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_49
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 125
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6bf5565f85fb2a0800000000000000
+      internalID: -6719554308022487345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_50
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 98
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f509a6cd9d2dcad0800000000000000
+      internalID: -2680436047549495818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_51
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda57c301b45d1030800000000000000
+      internalID: 3467020407394491100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_52
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 125
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7b6b1e3ce63d770800000000000000
+      internalID: 8634366698183899057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_53
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 96
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17f24cb56f901d10800000000000000
+      internalID: 2094349086026299162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_54
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5400c038309c42d40800000000000000
+      internalID: 5558788857002721349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_55
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 125
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f412433894a677f0800000000000000
+      internalID: -615123325487541008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_56
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 95
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c11ad855486c600800000000000000
+      internalID: 488223112599510060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_57
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9e9e0400eb97b30800000000000000
+      internalID: 4285665428718086572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_58
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 124
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4f651aac0eaf9b0800000000000000
+      internalID: -5045473271620373264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_59
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 127
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097c75a28bd4e5660800000000000000
+      internalID: 7376418693059168144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_60
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 95
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18532255017289ae0800000000000000
+      internalID: -1542439921273129599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_61
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 135
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb69765a92278eb50800000000000000
+      internalID: 6622668775242569407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_62
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 123
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d914b98178da37770800000000000000
+      internalID: 8607414108580168093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_63
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 128
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258d4bbdf2aaec080800000000000000
+      internalID: -9165201069126133678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_64
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 110
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b45621032b5b6770800000000000000
+      internalID: 8605071718922736820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_65
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 123
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be5ceab99b8cb240800000000000000
+      internalID: 4808871994507157169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_66
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 121
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f338548bcaa7a990800000000000000
+      internalID: -7374738073720441872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_67
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 130
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca697c547d0d4810800000000000000
+      internalID: 1751070623535819470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_68
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 126
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6573d3fc11306e0800000000000000
+      internalID: -1872633438273054989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_69
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 129
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657b13aa5ec2bce30800000000000000
+      internalID: 4524759615538313046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_70
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 96
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60adb76c06859f850800000000000000
+      internalID: 6411252717208721926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_71
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a638fcd0755d6c0800000000000000
+      internalID: -4119290567332762984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_72
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 110
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6cbf97fea67f2e0800000000000000
+      internalID: -2092085925114034445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_73
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 112
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f535eb2a268d3d370800000000000000
+      internalID: 8346252452596437855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_74
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 111
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdee40ac71f403d0800000000000000
+      internalID: -3241200314232148535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_75
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b12fed2933f43a0800000000000000
+      internalID: -6679063016468505775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_76
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 109
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ec6b9dd35e390c0800000000000000
+      internalID: -4570057143042519544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_77
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc952582fc1541a0800000000000000
+      internalID: -6826017832268620600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_78
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 95
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218e4a29a192ee520800000000000000
+      internalID: 2733167217966639122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_79
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 91
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e164fc964a0606860800000000000000
+      internalID: 7521117636974822942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_80
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 80
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de741f596ac99f00800000000000000
+      internalID: 1124152135921204948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_81
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e443c64b3da94c0800000000000000
+      internalID: -4279875723999293825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_82
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 95
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0563421a9020bb280800000000000000
+      internalID: -9026618787752561072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_83
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 95
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ed1c3c0041fca50800000000000000
+      internalID: 6543470777109438078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_84
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 73
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb24bd016db18f9f0800000000000000
+      internalID: -434566757821496642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_85
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5ef20ee12570f70800000000000000
+      internalID: 9153375060217554381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_86
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 52
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0baa95be00db7e0800000000000000
+      internalID: -1748240069528211220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_87
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb9c109caedcd240800000000000000
+      internalID: 4817970534113123301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_88
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e941b059ef452b80800000000000000
+      internalID: -8420236064799503904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_89
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98c8eae3f27b3f40800000000000000
+      internalID: 5709283344565979292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_90
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 50
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e825e077c967e4210800000000000000
+      internalID: 1319122155250537102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_91
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e15d7e5be496f30800000000000000
+      internalID: 4569269840129629753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_92
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e6c2788d6391f60800000000000000
+      internalID: 8005490116236439137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_93
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 48
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d517e665c414930800000000000000
+      internalID: 4125662667751906607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_94
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2630c6fe1f6aa4d0800000000000000
+      internalID: -3122561212848523731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_95
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b5a1003ae9eb90800000000000000
+      internalID: -7211975836350171350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_96
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bff937b01f3ae40800000000000000
+      internalID: 5666637787649014557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_97
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 47
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea42fbe3783c6e9c0800000000000000
+      internalID: -3898213441801870162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_98
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 80
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9060b00a927c9cf0800000000000000
+      internalID: -244194274022760290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_99
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 47
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eacb637f36f85970800000000000000
+      internalID: 8744009428919634664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_100
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 75
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96ab3f06d58a3c10800000000000000
+      internalID: 2034085336136263324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_101
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 87
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede546e20506f6ed0800000000000000
+      internalID: -2418608577382687010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_102
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 82
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb4083354e1b9650800000000000000
+      internalID: 6240614991217576950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_103
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 73
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b452ed2db3b0700800000000000000
+      internalID: 507565159865469840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_104
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 75
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383f50712d24ab350800000000000000
+      internalID: 6033208120913032067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_105
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 62
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d981f27c19f41f1b0800000000000000
+      internalID: -5624626972078434147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_106
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 81
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0249b42ef2751740800000000000000
+      internalID: 5122126587067187724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_107
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 78
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72ae0e7cb28f6ff0800000000000000
+      internalID: -40670125542694274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_108
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5cd307e938c4050800000000000000
+      internalID: 5786144337775412689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_109
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 48
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb18b885d95e86f0800000000000000
+      internalID: -680507720029693001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_110
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 62
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6c396b91ebba3d0800000000000000
+      internalID: -3194250493042637062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_111
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 64
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ade35916ec971c0800000000000000
+      internalID: -4505343033696396666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_112
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 68
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fd7d7840f6357f0800000000000000
+      internalID: -625033858024743029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_113
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 63
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbaedfaac500d3b0800000000000000
+      internalID: -5489881577672496139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_114
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 61
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dac33fb68913660800000000000000
+      internalID: 7363834455137234185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_115
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1656a7554351841c0800000000000000
+      internalID: -4519338911549725343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_116
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 47
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ccec378c2dfb380800000000000000
+      internalID: -8953205775811031964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_117
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 30
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daed04a9dde192370800000000000000
+      internalID: 8298197725531397805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_118
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 30
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60b75d363e26f030800000000000000
+      internalID: 3528058168583630958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_119
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d060cea10012940800000000000000
+      internalID: 5269493154629160337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_120
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 47
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80cbed494f87eab0800000000000000
+      internalID: -4978853318032113522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_121
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 47
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0a5f1fe0c671480800000000000000
+      internalID: -8928548924793970458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_122
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63454065c5389c370800000000000000
+      internalID: 8343344217283908662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_123
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b74c8a14d9a4b080800000000000000
+      internalID: -9172519812603295822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_124
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58197664a14c2a380800000000000000
+      internalID: -8961384691384479355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_125
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccb4a278ab55b140800000000000000
+      internalID: 4734791362285976780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_126
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419bf1829aec4cb90800000000000000
+      internalID: -7222420676477470444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_127
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1823e31283d3c40800000000000000
+      internalID: 5493608835890446825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_128
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2adca56b3694d540800000000000000
+      internalID: 5031811865532750381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_129
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434c2fc7665d9ecf0800000000000000
+      internalID: -222412070418463692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_130
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6cf22522a0dd660800000000000000
+      internalID: 7412091704245733100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_131
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7425c34169e0ccd0800000000000000
+      internalID: -2539773585878866818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_132
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9dc8901b6165a60800000000000000
+      internalID: 7662336765642725804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_133
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b5792ea164b69f0800000000000000
+      internalID: -474208254472791259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_134
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 28
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e863320b6485d30800000000000000
+      internalID: 4420360756583108110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_135
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 26
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a38f2cf5442556c0800000000000000
+      internalID: -4155375198177098847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_136
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 28
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b9b66590424a1a0800000000000000
+      internalID: -6799269914899407969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_137
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 30
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0953f86651aaa40800000000000000
+      internalID: 5380136235080978637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_138
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02c0ab971c3feea0800000000000000
+      internalID: -5841384119583325685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_139
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc6306d2b9d12ff0800000000000000
+      internalID: -62529557688521479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_140
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2dfce5c5e8df570800000000000000
+      internalID: 8502108198924178141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_141
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 4
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a345efe3484814830800000000000000
+      internalID: 4053666843137561658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_142
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9287138987a6420800000000000000
+      internalID: 2624042327957055949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_143
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 28
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c32c4244e2632b0800000000000000
+      internalID: -5605241816006640524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_144
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519d79b4a09a09c40800000000000000
+      internalID: 5517095405211867413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_145
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2816200d3d662bef0800000000000000
+      internalID: -93899582307409534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_146
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 16
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a18eb5d696ebd4b0800000000000000
+      internalID: -5414480591477374556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_147
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7f5ad652420e1f0800000000000000
+      internalID: -1017773772613748828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_148
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e6cfef1028f6990800000000000000
+      internalID: -7390545518407160275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_149
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382672efabc2dd40800000000000000
+      internalID: 5607768442308798515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_150
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24de41573c78f9940800000000000000
+      internalID: 5305108159618411842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_151
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 14
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5ac92888e9197f0800000000000000
+      internalID: -607530165574261335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_152
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7b2a5d4aecb17a0800000000000000
+      internalID: -6405298837650229259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_153
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 13
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1898d95d004b511f0800000000000000
+      internalID: -1074755020381124223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_154
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d98711cecbc68310800000000000000
+      internalID: 1407036022463105491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_155
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1141164a881e73ba0800000000000000
+      internalID: -6109166392515161071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_156
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdf52885421d0f80800000000000000
+      internalID: -8138828861742383682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_157
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49497bdc54663340800000000000000
+      internalID: 4843168799265474894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_158
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 0
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4bf80cc737a61b0800000000000000
+      internalID: -5662586601821195029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_159
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 0
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8bc1731d05dbbc0800000000000000
+      internalID: -3765764853908850473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_160
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098d6df92f82451f0800000000000000
+      internalID: -1057174989996369776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_161
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168eacf9a6b7086e0800000000000000
+      internalID: -1837332950089537439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_162
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5effa53b7853c930800000000000000
+      internalID: 4162267766825418335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Death_163
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a570d0a043cead20800000000000000
+      internalID: 3291783059997750696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Firelord_Death_0: 5438675160017081561
+      Firelord_Death_1: -1465484243423760662
+      Firelord_Death_10: -7628240075297022111
+      Firelord_Death_100: 2034085336136263324
+      Firelord_Death_101: -2418608577382687010
+      Firelord_Death_102: 6240614991217576950
+      Firelord_Death_103: 507565159865469840
+      Firelord_Death_104: 6033208120913032067
+      Firelord_Death_105: -5624626972078434147
+      Firelord_Death_106: 5122126587067187724
+      Firelord_Death_107: -40670125542694274
+      Firelord_Death_108: 5786144337775412689
+      Firelord_Death_109: -680507720029693001
+      Firelord_Death_11: 571096312044905598
+      Firelord_Death_110: -3194250493042637062
+      Firelord_Death_111: -4505343033696396666
+      Firelord_Death_112: -625033858024743029
+      Firelord_Death_113: -5489881577672496139
+      Firelord_Death_114: 7363834455137234185
+      Firelord_Death_115: -4519338911549725343
+      Firelord_Death_116: -8953205775811031964
+      Firelord_Death_117: 8298197725531397805
+      Firelord_Death_118: 3528058168583630958
+      Firelord_Death_119: 5269493154629160337
+      Firelord_Death_12: 289533073652089717
+      Firelord_Death_120: -4978853318032113522
+      Firelord_Death_121: -8928548924793970458
+      Firelord_Death_122: 8343344217283908662
+      Firelord_Death_123: -9172519812603295822
+      Firelord_Death_124: -8961384691384479355
+      Firelord_Death_125: 4734791362285976780
+      Firelord_Death_126: -7222420676477470444
+      Firelord_Death_127: 5493608835890446825
+      Firelord_Death_128: 5031811865532750381
+      Firelord_Death_129: -222412070418463692
+      Firelord_Death_13: 1247149643493070344
+      Firelord_Death_130: 7412091704245733100
+      Firelord_Death_131: -2539773585878866818
+      Firelord_Death_132: 7662336765642725804
+      Firelord_Death_133: -474208254472791259
+      Firelord_Death_134: 4420360756583108110
+      Firelord_Death_135: -4155375198177098847
+      Firelord_Death_136: -6799269914899407969
+      Firelord_Death_137: 5380136235080978637
+      Firelord_Death_138: -5841384119583325685
+      Firelord_Death_139: -62529557688521479
+      Firelord_Death_14: -2495253923376512028
+      Firelord_Death_140: 8502108198924178141
+      Firelord_Death_141: 4053666843137561658
+      Firelord_Death_142: 2624042327957055949
+      Firelord_Death_143: -5605241816006640524
+      Firelord_Death_144: 5517095405211867413
+      Firelord_Death_145: -93899582307409534
+      Firelord_Death_146: -5414480591477374556
+      Firelord_Death_147: -1017773772613748828
+      Firelord_Death_148: -7390545518407160275
+      Firelord_Death_149: 5607768442308798515
+      Firelord_Death_15: 559128413482260642
+      Firelord_Death_150: 5305108159618411842
+      Firelord_Death_151: -607530165574261335
+      Firelord_Death_152: -6405298837650229259
+      Firelord_Death_153: -1074755020381124223
+      Firelord_Death_154: 1407036022463105491
+      Firelord_Death_155: -6109166392515161071
+      Firelord_Death_156: -8138828861742383682
+      Firelord_Death_157: 4843168799265474894
+      Firelord_Death_158: -5662586601821195029
+      Firelord_Death_159: -3765764853908850473
+      Firelord_Death_16: 3827910114540082714
+      Firelord_Death_160: -1057174989996369776
+      Firelord_Death_161: -1837332950089537439
+      Firelord_Death_162: 4162267766825418335
+      Firelord_Death_163: 3291783059997750696
+      Firelord_Death_17: -576639978623219538
+      Firelord_Death_18: -7271696310419404955
+      Firelord_Death_19: 2657368639071136484
+      Firelord_Death_2: 2231727150648578989
+      Firelord_Death_20: 4129802793154911723
+      Firelord_Death_21: -1843749422687190282
+      Firelord_Death_22: 8029929092640048156
+      Firelord_Death_23: -1651768770584669315
+      Firelord_Death_24: -6913591835565608181
+      Firelord_Death_25: -5612834455459150696
+      Firelord_Death_26: 4296774257995161706
+      Firelord_Death_27: 637485323867073852
+      Firelord_Death_28: 8300777957588645992
+      Firelord_Death_29: 2939595087040466056
+      Firelord_Death_3: -4935768176041027690
+      Firelord_Death_30: 458006464785936010
+      Firelord_Death_31: -7073157002930579285
+      Firelord_Death_32: 108086597317137004
+      Firelord_Death_33: 7982519149849513006
+      Firelord_Death_34: 8950270064787007682
+      Firelord_Death_35: 791602044921961193
+      Firelord_Death_36: 594685387823945217
+      Firelord_Death_37: 6546527468017006267
+      Firelord_Death_38: 8751742131807432326
+      Firelord_Death_39: -8092073077377705107
+      Firelord_Death_4: -6929718575919730224
+      Firelord_Death_40: 6493813784767363018
+      Firelord_Death_41: -2203240613431508307
+      Firelord_Death_42: -8978060711474704949
+      Firelord_Death_43: 5649506884907267718
+      Firelord_Death_44: -9000391831902932899
+      Firelord_Death_45: 4313039857799452565
+      Firelord_Death_46: 446696552976441854
+      Firelord_Death_47: -183125335822125413
+      Firelord_Death_48: 3196719295011683533
+      Firelord_Death_49: -6719554308022487345
+      Firelord_Death_5: -4249620037978069090
+      Firelord_Death_50: -2680436047549495818
+      Firelord_Death_51: 3467020407394491100
+      Firelord_Death_52: 8634366698183899057
+      Firelord_Death_53: 2094349086026299162
+      Firelord_Death_54: 5558788857002721349
+      Firelord_Death_55: -615123325487541008
+      Firelord_Death_56: 488223112599510060
+      Firelord_Death_57: 4285665428718086572
+      Firelord_Death_58: -5045473271620373264
+      Firelord_Death_59: 7376418693059168144
+      Firelord_Death_6: 1272961713979900568
+      Firelord_Death_60: -1542439921273129599
+      Firelord_Death_61: 6622668775242569407
+      Firelord_Death_62: 8607414108580168093
+      Firelord_Death_63: -9165201069126133678
+      Firelord_Death_64: 8605071718922736820
+      Firelord_Death_65: 4808871994507157169
+      Firelord_Death_66: -7374738073720441872
+      Firelord_Death_67: 1751070623535819470
+      Firelord_Death_68: -1872633438273054989
+      Firelord_Death_69: 4524759615538313046
+      Firelord_Death_7: 5413417846300880138
+      Firelord_Death_70: 6411252717208721926
+      Firelord_Death_71: -4119290567332762984
+      Firelord_Death_72: -2092085925114034445
+      Firelord_Death_73: 8346252452596437855
+      Firelord_Death_74: -3241200314232148535
+      Firelord_Death_75: -6679063016468505775
+      Firelord_Death_76: -4570057143042519544
+      Firelord_Death_77: -6826017832268620600
+      Firelord_Death_78: 2733167217966639122
+      Firelord_Death_79: 7521117636974822942
+      Firelord_Death_8: -5958911517476314483
+      Firelord_Death_80: 1124152135921204948
+      Firelord_Death_81: -4279875723999293825
+      Firelord_Death_82: -9026618787752561072
+      Firelord_Death_83: 6543470777109438078
+      Firelord_Death_84: -434566757821496642
+      Firelord_Death_85: 9153375060217554381
+      Firelord_Death_86: -1748240069528211220
+      Firelord_Death_87: 4817970534113123301
+      Firelord_Death_88: -8420236064799503904
+      Firelord_Death_89: 5709283344565979292
+      Firelord_Death_9: 498821520881666863
+      Firelord_Death_90: 1319122155250537102
+      Firelord_Death_91: 4569269840129629753
+      Firelord_Death_92: 8005490116236439137
+      Firelord_Death_93: 4125662667751906607
+      Firelord_Death_94: -3122561212848523731
+      Firelord_Death_95: -7211975836350171350
+      Firelord_Death_96: 5666637787649014557
+      Firelord_Death_97: -3898213441801870162
+      Firelord_Death_98: -244194274022760290
+      Firelord_Death_99: 8744009428919634664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

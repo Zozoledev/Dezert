@@ -60,7 +60,7 @@ public class FollowPlayerNPC : MonoBehaviour
         Vector2 whereHeMoved = ForWalkingAnimation();
         animator.SetFloat("MovingX", whereHeMoved.x);
         animator.SetFloat("MovingY", whereHeMoved.y);
-        //Debug.Log(whereHeMoved);
+        
 
         lastPosition = transform.position;
 

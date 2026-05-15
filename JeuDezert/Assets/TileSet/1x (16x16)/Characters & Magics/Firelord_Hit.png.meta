@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: a12ff6107794e4d4290d7a58c886dd81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8366161138153437533
+    second: Firelord_Hit_0
+  - first:
+      213: 5587828922019611972
+    second: Firelord_Hit_1
+  - first:
+      213: -7491309197862835937
+    second: Firelord_Hit_2
+  - first:
+      213: -2090070189235497919
+    second: Firelord_Hit_3
+  - first:
+      213: -1006595382124078846
+    second: Firelord_Hit_4
+  - first:
+      213: -2440597068949087558
+    second: Firelord_Hit_5
+  - first:
+      213: -2178710230491201601
+    second: Firelord_Hit_6
+  - first:
+      213: 2799157753315862467
+    second: Firelord_Hit_7
+  - first:
+      213: -5744487524058146752
+    second: Firelord_Hit_8
+  - first:
+      213: -3951763772840443016
+    second: Firelord_Hit_9
+  - first:
+      213: -1747840603137483737
+    second: Firelord_Hit_10
+  - first:
+      213: 1211679626889639207
+    second: Firelord_Hit_11
+  - first:
+      213: -4128116574361544474
+    second: Firelord_Hit_12
+  - first:
+      213: 1069785093562082340
+    second: Firelord_Hit_13
+  - first:
+      213: 2788809709473324091
+    second: Firelord_Hit_14
+  - first:
+      213: -7940114650061421323
+    second: Firelord_Hit_15
+  - first:
+      213: -7096888524125835845
+    second: Firelord_Hit_16
+  - first:
+      213: -1934544992741306649
+    second: Firelord_Hit_17
+  - first:
+      213: -4620888291095407525
+    second: Firelord_Hit_18
+  - first:
+      213: -7422178349161772115
+    second: Firelord_Hit_19
+  - first:
+      213: 3243599757594375276
+    second: Firelord_Hit_20
+  - first:
+      213: 3335329545269807794
+    second: Firelord_Hit_21
+  - first:
+      213: -2107458728684712179
+    second: Firelord_Hit_22
+  - first:
+      213: -1727459154918490267
+    second: Firelord_Hit_23
+  - first:
+      213: 7110854275073115795
+    second: Firelord_Hit_24
+  - first:
+      213: 6889449650851720702
+    second: Firelord_Hit_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Firelord_Hit_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6cfaa45cc65eb80800000000000000
+      internalID: -8366161138153437533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44502aa8cc4fb8d40800000000000000
+      internalID: 5587828922019611972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19e4c6a9f5890890800000000000000
+      internalID: -7491309197862835937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_3
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1441cfe8c349ef2e0800000000000000
+      internalID: -2090070189235497919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20912f745dad702f0800000000000000
+      internalID: -1006595382124078846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba1e6985e1412ed0800000000000000
+      internalID: -2440597068949087558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 96
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfff03b69aa3c1e0800000000000000
+      internalID: -2178710230491201601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_7
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 100
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c72ca4652b98d620800000000000000
+      internalID: 2799157753315862467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048d9df480b7740b0800000000000000
+      internalID: -5744487524058146752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_9
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 125
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873869339c38829c0800000000000000
+      internalID: -3951763772840443016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_10
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 100
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c5cfd5b3c6eb7e0800000000000000
+      internalID: -1747840603137483737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_11
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725b55e6330c0d010800000000000000
+      internalID: 1211679626889639207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_12
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 125
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e817c9e8dbf5b6c0800000000000000
+      internalID: -4128116574361544474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424a6c7efd3a8de00800000000000000
+      internalID: 1069785093562082340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 52
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c515fa7a7d3b620800000000000000
+      internalID: 2788809709473324091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4c6375bcb0fc190800000000000000
+      internalID: -7940114650061421323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdeeecfc79c28d90800000000000000
+      internalID: -7096888524125835845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 52
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eec4a9249d1725e0800000000000000
+      internalID: -1934544992741306649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_18
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b541f7ee49e4fdfb0800000000000000
+      internalID: -4620888291095407525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_19
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab0e96ad102ff890800000000000000
+      internalID: -7422178349161772115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_20
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64b4f05bc4930d20800000000000000
+      internalID: 3243599757594375276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_21
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba0ca2dc88794e20800000000000000
+      internalID: 3335329545269807794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f83f9b37dc0c2e0800000000000000
+      internalID: -2107458728684712179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_23
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f36131d05d608e0800000000000000
+      internalID: -1727459154918490267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_24
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960d4bc944dea260800000000000000
+      internalID: 7110854275073115795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Hit_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 96
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efda4f0a4fd3c9f50800000000000000
+      internalID: 6889449650851720702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Firelord_Hit_0: -8366161138153437533
+      Firelord_Hit_1: 5587828922019611972
+      Firelord_Hit_10: -1747840603137483737
+      Firelord_Hit_11: 1211679626889639207
+      Firelord_Hit_12: -4128116574361544474
+      Firelord_Hit_13: 1069785093562082340
+      Firelord_Hit_14: 2788809709473324091
+      Firelord_Hit_15: -7940114650061421323
+      Firelord_Hit_16: -7096888524125835845
+      Firelord_Hit_17: -1934544992741306649
+      Firelord_Hit_18: -4620888291095407525
+      Firelord_Hit_19: -7422178349161772115
+      Firelord_Hit_2: -7491309197862835937
+      Firelord_Hit_20: 3243599757594375276
+      Firelord_Hit_21: 3335329545269807794
+      Firelord_Hit_22: -2107458728684712179
+      Firelord_Hit_23: -1727459154918490267
+      Firelord_Hit_24: 7110854275073115795
+      Firelord_Hit_25: 6889449650851720702
+      Firelord_Hit_3: -2090070189235497919
+      Firelord_Hit_4: -1006595382124078846
+      Firelord_Hit_5: -2440597068949087558
+      Firelord_Hit_6: -2178710230491201601
+      Firelord_Hit_7: 2799157753315862467
+      Firelord_Hit_8: -5744487524058146752
+      Firelord_Hit_9: -3951763772840443016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
