@@ -1,7 +1,7 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:VisualElement name="HealthBarBackground" style="flex-grow: 1; position: absolute; background-image: url(&quot;project://database/Assets/TileSet/HealthBar/HealthBar_1.0.png?fileID=2800000&amp;guid=214dbf25501629846ba4eec5e1bd79df&amp;type=3#HealthBar_1.0&quot;); overflow: visible; width: 100%; height: 100%;">
-        <ui:VisualElement name="HealthBarMask" style="flex-grow: 1; position: absolute; width: 66%; height: 42%; top: 29%; left: 30%; overflow: hidden;">
-            <ui:VisualElement name="HealthBarFill" style="flex-grow: 1; background-color: rgb(220, 20, 60); overflow: hidden; position: absolute; width: 100%; height: 100%;"/>
+    <ui:VisualElement name="HealthBarBackground" style="flex-grow: 1; position: absolute; background-image: url(&quot;project://database/Assets/TileSet/HealthBar/HealthBarPlayer_1.0.png?fileID=2800000&amp;guid=cfb0dd173aeb3f040896b22c2c9cc813&amp;type=3#HealthBarPlayer_1.0&quot;); overflow: visible; width: 25%; height: 25%;">
+        <ui:VisualElement name="HealthBarMask" style="flex-grow: 1; position: absolute; width: 61%; height: 31%; top: 36%; left: 27%; overflow: hidden;">
+            <ui:VisualElement name="HealthBarFill" style="flex-grow: 1; background-color: rgb(201, 69, 93); overflow: hidden; position: absolute; width: 100%; height: 100%;"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

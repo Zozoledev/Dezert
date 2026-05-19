@@ -39,11 +39,15 @@ public class Spawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        seconds += Time.deltaTime;
-        if(seconds >= 3)
-        {
-            Instantiate(Zombies, liste[Random.Range(0, liste.Count)], Zombies.transform.rotation);
-            seconds = 0;
+
+        if (!Controller.IsInHouse)
+        {            
+            seconds += Time.deltaTime;
+            if(seconds >= 3)
+            {
+                Instantiate(Zombies, liste[Random.Range(0, liste.Count)], Zombies.transform.rotation);
+                seconds = 0;
+            }
         }
 
 

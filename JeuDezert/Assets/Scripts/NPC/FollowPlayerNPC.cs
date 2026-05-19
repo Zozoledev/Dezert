@@ -7,6 +7,7 @@ public class FollowPlayerNPC : MonoBehaviour
 {
     [Header("Info Player")]
     [SerializeField] private GameObject PlayerPosition;
+  
 
     [Header("INFO NPC")]
     [SerializeField] private float speed;
@@ -16,6 +17,8 @@ public class FollowPlayerNPC : MonoBehaviour
     [Header("Gameplay")]
     public float life = 20f;
     private Bar healthbar;
+
+    
     
 
 
@@ -26,6 +29,7 @@ public class FollowPlayerNPC : MonoBehaviour
         lastPosition = transform.position;
         PlayerPosition = GameObject.Find("Player");
         healthbar = GetComponentInChildren<Bar>();
+       
         
     }
 
@@ -55,6 +59,7 @@ public class FollowPlayerNPC : MonoBehaviour
     void Update()
     {
        
+       if(!Controller.IsInHouse)
         transform.position = Vector2.MoveTowards(transform.position, new Vector2(PlayerPosition.transform.position.x, PlayerPosition.transform.position.y), speed * Time.deltaTime);
 
         Vector2 whereHeMoved = ForWalkingAnimation();

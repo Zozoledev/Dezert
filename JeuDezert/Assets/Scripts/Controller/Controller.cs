@@ -34,8 +34,10 @@ public class Controller : MonoBehaviour
 
     [Header("Gameplay")]
     public static float damage = 10f;
-
-    public static bool test = false ;
+     public static float maxHealth = 30f;
+     public static float health = maxHealth;
+     public static bool IsInHouse = false;
+    public float _debugSETHEALTH;
 
 
 
@@ -50,7 +52,10 @@ public class Controller : MonoBehaviour
 
         pressAttack = false;
 
-        test = false;
+       
+        IsInHouse = false;
+
+        _debugSETHEALTH = health;
 
 
     }
@@ -89,14 +94,15 @@ public class Controller : MonoBehaviour
         //Debug.Log("DIRECTION = " + direction );
         isMoving = true;
         
-        test = true;
+      
 
         
     }
 
     private void Update()
     {
-        
+        health = _debugSETHEALTH;
+
         if (isMoving)
         {
             Vector2 directionRound = ReturnLastPositionForAnimation(direction);
@@ -105,10 +111,7 @@ public class Controller : MonoBehaviour
             animator.SetBool("isMoving", true);
         }
         animator.SetBool("isAttacking", pressAttack);
-        if (direction != Vector2.zero)
-        {
-            rb.MovePosition(rb.position + direction * speed * Time.deltaTime);
-        }
+        
 
         if (pressAttack)
         {
@@ -128,8 +131,12 @@ public class Controller : MonoBehaviour
 
     void FixedUpdate()
     {
-      
-
+        if (direction != Vector2.zero)
+        {
+            rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
+            
+        
+        }
     }
 
     private Vector2 ReturnLastPositionForAnimation(Vector2 modifying)
@@ -146,15 +153,26 @@ public class Controller : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
        
-        if (collision.gameObject.name == "EnterHouse") transform.position = InsideHousePosition.transform.position;
-        if (collision.gameObject.name == "ExitHouse") transform.position = startPosition.transform.position;
+        if (collision.gameObject.name == "EnterHouse")
+        { 
+            transform.position = InsideHousePosition.transform.position;
+            IsInHouse = true;
+        }
+        if (collision.gameObject.name == "ExitHouse")
+        {
+            transform.position = startPosition.transform.position;
+            IsInHouse = false;
+        }
         if (collision.gameObject.name == "Etablie")
         {
             menuUpgrade.SetActive(true);
             transform.position = InsideHousePosition.transform.position;
+            
 
         } 
-            
+        if(collision.gameObject.name == "Collider"){
+            Debug.Log("TOUCHJ COLLIDER");
+        }
         
 
     }
