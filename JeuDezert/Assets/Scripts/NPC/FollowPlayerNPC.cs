@@ -18,6 +18,8 @@ public class FollowPlayerNPC : MonoBehaviour
     public float life = 20f;
     private Bar healthbar;
 
+    public float dmg = 5f;
+
     
     
 

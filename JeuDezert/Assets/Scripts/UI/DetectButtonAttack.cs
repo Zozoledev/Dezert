@@ -50,9 +50,9 @@ public class DetectButtonAttack : MonoBehaviour
 
     private System.Collections.IEnumerator ResetAttackAfterAnimation()
     {
-        // Attendre la durée de l'animation (remplacez 1f par la durée réelle de votre animation)
         
-        yield return new WaitForSeconds(0.5f); // Ajustez selon la longueur de l'animation
+        
+        yield return new WaitForSeconds(0.5f); 
         Controller.pressAttack = false;
     }
 
