@@ -12,9 +12,8 @@ public class Controller : MonoBehaviour
 
     [Header("Movement")]  
     [SerializeField] private float speed;
-    Rigidbody2D rb;
+    private Rigidbody2D rb;
     private GameObject cam;
-    public static bool canMove = true;
     public InputActionReference moveAction;
     [SerializeField] private Vector2 direction = Vector2.zero;
     
@@ -37,7 +36,7 @@ public class Controller : MonoBehaviour
      public static float maxHealth = 30f;
      public static float health = maxHealth;
      public static bool IsInHouse = false;
-    public float _debugSETHEALTH;
+
 
 
 
@@ -55,7 +54,7 @@ public class Controller : MonoBehaviour
        
         IsInHouse = false;
 
-        _debugSETHEALTH = health;
+   
 
 
     }
@@ -91,17 +90,12 @@ public class Controller : MonoBehaviour
     private void OnMoveActionPerfomed(InputAction.CallbackContext context)
     {
         direction = context.ReadValue<Vector2>();
-        //Debug.Log("DIRECTION = " + direction );
-        isMoving = true;
-        
-      
-
-        
+        isMoving = true;  
     }
 
     private void Update()
     {
-        health = _debugSETHEALTH;
+        
 
         if (isMoving)
         {
@@ -170,11 +164,13 @@ public class Controller : MonoBehaviour
             
 
         } 
-        if(collision.gameObject.name == "Collider"){
-            Debug.Log("TOUCHJ COLLIDER");
-        }
-        
+       
 
+    }
+
+    public static void gettingTouch(float dmg)
+    {
+        health -= dmg;
     }
 
 
