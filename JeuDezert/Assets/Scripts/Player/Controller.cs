@@ -118,6 +118,18 @@ public class Controller : MonoBehaviour
         }
 
         lastInput = direction;
+
+        if(health <= 0){
+            Spawner.CanSpawn = false;
+            GameObject spawn = GameObject.Find("Zombie(Clone)");
+            while(spawn != null){
+                DestroyImmediate(spawn);
+                spawn = GameObject.Find("Zombie(Clone)");
+            }
+            transform.position = startPosition.transform.position;
+            health = maxHealth;
+            Spawner.CanSpawn = true;
+        }
         
       
 

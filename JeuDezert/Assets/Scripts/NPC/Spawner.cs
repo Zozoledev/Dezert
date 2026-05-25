@@ -6,6 +6,9 @@ using UnityEngine.Tilemaps;
 
 public class Spawner : MonoBehaviour
 {
+
+    [Header("CONFIG")]
+    public static bool CanSpawn;
     [Header("TILE_MAP")]
     [SerializeField] private Tilemap tileMap;
     [SerializeField] private List<Vector3Int> liste;
@@ -33,6 +36,7 @@ public class Spawner : MonoBehaviour
         }
 
         seconds = 0;
+        CanSpawn = true;
         
     }
 
@@ -40,7 +44,7 @@ public class Spawner : MonoBehaviour
     void Update()
     {
 
-        if (!Controller.IsInHouse)
+        if (!Controller.IsInHouse && CanSpawn)
         {            
             seconds += Time.deltaTime;
             if(seconds >= 3)

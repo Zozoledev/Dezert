@@ -14,7 +14,10 @@ public class ItemController : MonoBehaviour
 
     public void UseItem(string itemName){
         itemName = itemName.Replace("(Clone)", "").Trim();
-        MethodInfo method = GetType().GetMethod(itemName);
+        MethodInfo method = GetType().GetMethod(
+            itemName,
+            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic
+        );
         if(method != null) method.Invoke(this, null);
         else Debug.LogWarning($"Fonction manquante pour {itemName}");
 
@@ -35,7 +38,13 @@ public class ItemController : MonoBehaviour
     }
 
 
-    private void HelathItem(){
+    private void TrashItem()
+    {
+        
+    }
+
+    
+    private void HealthItem(){
         Debug.Log("HEALTH ITEM TOUCH");
     }
 
