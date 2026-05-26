@@ -450,7 +450,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1622420205
-  m_SortingLayer: 8
+  m_SortingLayer: 9
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4390369720938458348, guid: a34fcd2f4723d344c980614c6b0ada66, type: 3}
@@ -503,6 +503,9 @@ MonoBehaviour:
   animator: {fileID: 0}
   life: 20
   dmg: 5
+  ItemCollection:
+  - {fileID: 5632238531725201414, guid: 2ab7b28af6b52fc9f85cfc442ca2686e, type: 3}
+  - {fileID: 7737169874584386805, guid: 40d8af9b39822b91aacecbc009d5284f, type: 3}
 --- !u!61 &8174463475738408581
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -1,4 +1,5 @@
 using Unity.VisualScripting;
+using System.Collections.Generic;
 using UnityEngine;
 
 
@@ -19,6 +20,8 @@ public class FollowPlayerNPC : MonoBehaviour
     private Bar healthbar;
 
     public float dmg = 5f;
+    public List<GameObject> ItemCollection;
+    
 
     
     
@@ -57,6 +60,10 @@ public class FollowPlayerNPC : MonoBehaviour
 
     }
 
+    void OnDestroy(){
+
+    }
+
     // Update is called once per frame
     void Update()
     {
@@ -71,6 +78,13 @@ public class FollowPlayerNPC : MonoBehaviour
 
         lastPosition = transform.position;
 
-        if(life <= 0f) Destroy(transform.gameObject);
+        if(life <= 0f) {
+            if(ItemCollection != null ||  ItemCollection.Count > 0){  
+                Instantiate(ItemCollection[Random.Range(0, ItemCollection.Count)], 
+                new Vector3(lastPosition.x, lastPosition.y, 0),
+                Quaternion.identity);
+            }
+            Destroy(transform.gameObject);
+        }
     }
 }

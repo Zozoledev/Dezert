@@ -47,7 +47,7 @@ public class Spawner : MonoBehaviour
         if (!Controller.IsInHouse && CanSpawn)
         {            
             seconds += Time.deltaTime;
-            if(seconds >= 3)
+            if(seconds >= 5)
             {
                 Instantiate(Zombies, liste[Random.Range(0, liste.Count)], Zombies.transform.rotation);
                 seconds = 0;

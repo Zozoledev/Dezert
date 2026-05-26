@@ -11,35 +11,40 @@ public class Controller : MonoBehaviour
 {
 
     [Header("Movement")]  
-    [SerializeField] private float speed;
-    private Rigidbody2D rb;
-    private GameObject cam;
-    public InputActionReference moveAction;
-    [SerializeField] private Vector2 direction = Vector2.zero;
+        [SerializeField] private float speed;
+        private Rigidbody2D rb;
+        private GameObject cam;
+        public InputActionReference moveAction;
+        [SerializeField] private Vector2 direction = Vector2.zero;
     
     [Header("Animation")]
-    [SerializeField] private Animator animator;
-    [SerializeField]private Vector2 lastInput;
-    [SerializeField]private bool isMoving;
-    public static bool pressAttack = false;
+        [SerializeField] private Animator animator;
+        [SerializeField]private Vector2 lastInput;
+        [SerializeField]private bool isMoving;
+        public static bool pressAttack = false;
 
     [Header("Teleportation")]
-    [SerializeField] private GameObject startPosition;
-    [SerializeField] private GameObject InsideHousePosition;
+        [SerializeField] private GameObject startPosition;
+        [SerializeField] private GameObject InsideHousePosition;
 
     [Header("MENU")]
-    [SerializeField] private GameObject menuUpgrade;
-    [SerializeField] private GameObject cursor;
+        [SerializeField] private GameObject menuUpgrade;
+        [SerializeField] private GameObject cursor;
 
     [Header("Gameplay")]
-    public static float damage = 10f;
-     public static float maxHealth = 30f;
-     public static float health = maxHealth;
-     public static bool IsInHouse = false;
+        public static float damage = 10f;
+        public static float maxHealth = 30f;
+        public static float health = maxHealth;
+        public static bool IsInHouse = false;
+        public static float TrashCount = 0f;
 
 
 
 
+
+    public static void healPlayer(float heal){
+        health = Math.Clamp(health + heal, 0, maxHealth);
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -58,6 +63,7 @@ public class Controller : MonoBehaviour
 
 
     }
+
 
     private void OnEnable()
     {       

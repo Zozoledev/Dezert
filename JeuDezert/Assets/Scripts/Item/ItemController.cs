@@ -40,12 +40,13 @@ public class ItemController : MonoBehaviour
 
     private void TrashItem()
     {
-        
+        Controller.TrashCount += 10f;
     }
 
     
     private void HealthItem(){
-        Debug.Log("HEALTH ITEM TOUCH");
+        float _healvalue = 10f;
+        Controller.healPlayer(_healvalue);
     }
 
 
