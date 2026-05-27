@@ -21,8 +21,8 @@ public class FollowPlayerNPC : MonoBehaviour
 
     public float dmg = 5f;
     public List<GameObject> ItemCollection;
-    
-
+    public bool CanAttack;
+    public bool ApplyingDMG;
     
     
 
@@ -34,6 +34,9 @@ public class FollowPlayerNPC : MonoBehaviour
         lastPosition = transform.position;
         PlayerPosition = GameObject.Find("Player");
         healthbar = GetComponentInChildren<Bar>();
+        CanAttack = true;
+        ApplyingDMG = false;
+        
        
         
     }
@@ -64,9 +67,23 @@ public class FollowPlayerNPC : MonoBehaviour
 
     }
 
+    private System.Collections.IEnumerator ResetReceiveDamage()
+    {
+        yield return new WaitForSeconds(2f); 
+        CanAttack = true;
+    }
+
     // Update is called once per frame
     void Update()
     {
+
+        if(ApplyingDMG){
+            Controller.gettingTouch(dmg);
+            CanAttack = false;
+            ApplyingDMG = false;
+            StartCoroutine(ResetReceiveDamage());
+        }
+
        
        if(!Controller.IsInHouse)
         transform.position = Vector2.MoveTowards(transform.position, new Vector2(PlayerPosition.transform.position.x, PlayerPosition.transform.position.y), speed * Time.deltaTime);
@@ -86,5 +103,9 @@ public class FollowPlayerNPC : MonoBehaviour
             }
             Destroy(transform.gameObject);
         }
+
+
+
+
     }
 }

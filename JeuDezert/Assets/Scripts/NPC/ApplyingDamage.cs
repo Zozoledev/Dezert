@@ -10,7 +10,7 @@ public class ApplyingDamage : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        _canReceiveDamage = true;
+        
         _parentScript = GetComponentInParent<FollowPlayerNPC>();
         _playerIsinTrigger = false;
     }
@@ -18,19 +18,11 @@ public class ApplyingDamage : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(_canReceiveDamage && _playerIsinTrigger){
-            Controller.gettingTouch(_parentScript.dmg);
-            _canReceiveDamage = false;
-            StartCoroutine(ResetReceiveDamage());
-
+        if(_playerIsinTrigger && _parentScript.CanAttack){
+            _parentScript.ApplyingDMG = true;
         }
     }
 
-    private System.Collections.IEnumerator ResetReceiveDamage()
-    {
-        yield return new WaitForSeconds(3f); 
-        _canReceiveDamage = true;
-    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
