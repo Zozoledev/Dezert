@@ -20,7 +20,7 @@ public class AttackHitboxController : MonoBehaviour
     void Start()
     {
         posHitbox.Clear();
-        for(int i = 1; i < transform.childCount; i++)
+        for(int i = 1; i < transform.childCount - 1; i++)
         {
             posHitbox.Add(transform.GetChild(i).gameObject);
             posHitbox[i-1].SetActive(false);
