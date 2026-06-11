@@ -9,6 +9,7 @@ public class UiUpgrade : MonoBehaviour
     [SerializeField] private Button upgradeDMG;
     [SerializeField] private Button upgradeHLT;
     [SerializeField] private Button exit;
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -22,6 +23,8 @@ public class UiUpgrade : MonoBehaviour
 
         upgradeDMG.clicked += upgradeDMGfunct;
         exit.clicked += exitfunct;
+
+        
 
 
 
@@ -48,6 +51,15 @@ public class UiUpgrade : MonoBehaviour
         {
             exit.clicked += exitfunct;
         }
+
+        var label = root.Q<Label>("Ttile_Damage");
+        var container = label.parent;
+
+        container.RegisterCallback<GeometryChangedEvent>(evt => {
+            float parentWidth = evt.newRect.width;
+            label.style.fontSize = parentWidth * 0.05f; 
+        });
+
        
     }
 
