@@ -9,6 +9,7 @@ public class UiUpgrade : MonoBehaviour
     [SerializeField] private Button upgradeDMG;
     [SerializeField] private Button upgradeHLT;
     [SerializeField] private Button exit;
+    [SerializeField] private Label _damage_information;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -52,15 +53,16 @@ public class UiUpgrade : MonoBehaviour
             exit.clicked += exitfunct;
         }
 
-        var label = root.Q<Label>("Ttile_Damage");
-        var container = label.parent;
+        var scalableLabels = root.Query<Label>().Class("scalable").ToList();
 
-        container.RegisterCallback<GeometryChangedEvent>(evt => {
-            float parentWidth = evt.newRect.width;
-            label.style.fontSize = parentWidth * 0.05f; 
-        });
+        foreach(var label in scalableLabels){
+            label.parent?.RegisterCallback<GeometryChangedEvent>(evt => {
+                float parentWidth =evt.newRect.width;
+                label.style.fontSize = parentWidth * 0.05f;
+            });     
+        }
 
-       
+        _damage_information = root.Q<Label>("Damage_Information");
     }
 
     private void OnDisable()
@@ -89,7 +91,7 @@ public class UiUpgrade : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-      
-
+      _damage_information.text = "" + Controller.damage + " dmg.";
+ 
     }
 }

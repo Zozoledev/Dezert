@@ -9,6 +9,10 @@ public class UiTrash : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        
+    }
+
+    void OnEnable(){
         _ui = GetComponent<UIDocument>();
         var root = _ui.rootVisualElement;
 
