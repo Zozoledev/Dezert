@@ -1109939,6 +1109939,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UiUpgrade
   upgradeUI: {fileID: 1200206964}
   upgradeUIGameObject: {fileID: 1200206963}
+  _lvl_dmg_upgrade: 0
 --- !u!1 &1307094843
 GameObject:
   m_ObjectHideFlags: 0

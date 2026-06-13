@@ -10,6 +10,12 @@ public class UiUpgrade : MonoBehaviour
     [SerializeField] private Button upgradeHLT;
     [SerializeField] private Button exit;
     [SerializeField] private Label _damage_information;
+    [SerializeField] private Label _nex_upgrade_damge;
+    
+    [Header("Equilibrage")]
+    //coin upgrade degats
+    [SerializeField] private int _lvl_dmg_upgrade;
+    private float count_trash => _lvl_dmg_upgrade * 20f;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -24,6 +30,8 @@ public class UiUpgrade : MonoBehaviour
 
         upgradeDMG.clicked += upgradeDMGfunct;
         exit.clicked += exitfunct;
+
+        _lvl_dmg_upgrade = 1;
 
         
 
@@ -63,6 +71,7 @@ public class UiUpgrade : MonoBehaviour
         }
 
         _damage_information = root.Q<Label>("Damage_Information");
+        _nex_upgrade_damge = root.Q<Label>("Next_upgrade_dmg");
     }
 
     private void OnDisable()
@@ -80,7 +89,12 @@ public class UiUpgrade : MonoBehaviour
 
     private void upgradeDMGfunct()
     {
-        Debug.Log("BUTTON CLICKED");
+        if(Controller.TrashCount >= count_trash){
+            Controller.TrashCount -= count_trash;
+            Controller.damage *= 1.50f;
+            _lvl_dmg_upgrade++;
+
+        }
     }
 
     public void exitfunct()
@@ -91,7 +105,9 @@ public class UiUpgrade : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-      _damage_information.text = "" + Controller.damage + " dmg.";
+      _damage_information.text = "" + (int)Controller.damage + " de degats";
+      var count_next_dmg = (int) Controller.damage * 1.50f -  Controller.damage;
+      _nex_upgrade_damge.text = "-" + count_trash + " trash pour +" + count_next_dmg + " de degats" ;
  
     }
 }
