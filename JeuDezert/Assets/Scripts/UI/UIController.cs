@@ -3,7 +3,7 @@ using UnityEngine;
 public class UIController : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [SerializeField] private GameObject cursor;
+    [SerializeField] private GameObject[] cursor;
     [SerializeField] private GameObject menuUpgrade;
     void Start()
     {
@@ -15,11 +15,15 @@ public class UIController : MonoBehaviour
     {
         if (menuUpgrade.activeSelf)
         {
-            cursor.SetActive(false);
+            foreach(var gameobject in cursor){
+                gameobject.SetActive(false);
+            }
         }
         else
         {
-            cursor.SetActive(true);
+            foreach(var gameobject in cursor){
+                gameobject.SetActive(true);
+            }
         }
         
     }

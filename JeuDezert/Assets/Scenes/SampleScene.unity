@@ -2479,7 +2479,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a28288be4140cba41aa3938e38683b92, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIController
-  cursor: {fileID: 1485586510}
+  cursor:
+  - {fileID: 1864524515}
+  - {fileID: 1485586510}
   menuUpgrade: {fileID: 1200206963}
 --- !u!1 &415118729
 GameObject:
@@ -1109880,6 +1109882,7 @@ GameObject:
   - component: {fileID: 1200206965}
   - component: {fileID: 1200206964}
   - component: {fileID: 1200206966}
+  - component: {fileID: 1200206967}
   m_Layer: 5
   m_Name: UpgradeMenu
   m_TagString: Untagged
@@ -1109940,6 +1109943,29 @@ MonoBehaviour:
   upgradeUI: {fileID: 1200206964}
   upgradeUIGameObject: {fileID: 1200206963}
   _lvl_dmg_upgrade: 0
+--- !u!114 &1200206967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200206963}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e32edd2a8439d676a07ae2a0278dae1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UiAnimatedBackground
+  _animationFrames:
+  - {fileID: -3238800888916415769, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: 1337134553, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: -94236890, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: 2034038890, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: 1983294503, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: 1014807313, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: -376590697, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: 65516464, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  - {fileID: -1123573693, guid: 5277dab4c86ecff258fb1403be5e0b83, type: 3}
+  _framesPerSecond: 10
 --- !u!1 &1307094843
 GameObject:
   m_ObjectHideFlags: 0
@@ -1112356,11 +1112382,11 @@ Transform:
   m_GameObject: {fileID: 1864524515}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -400, y: -186.5285, z: 0}
-  m_LocalScale: {x: 0.25906736, y: 0.25906736, z: 0.25906736}
+  m_LocalPosition: {x: 0.000015258789, y: 0.00002336502, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1978516507}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1864524518
 MonoBehaviour:
@@ -1278249,7 +1278275,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1886194696}
-  - {fileID: 1864524517}
   m_Father: {fileID: 1485586511}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1278546,4 +1278571,5 @@ SceneRoots:
   - {fileID: 1200206965}
   - {fileID: 391987224}
   - {fileID: 756047913}
+  - {fileID: 1864524517}
   - {fileID: 1485586511}

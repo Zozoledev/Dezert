@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Background" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/TileSet/UpgradeDMG/v2/background_upgrade_3.0.png?fileID=2800000&amp;guid=5c00be51ae15130379310ad050c483a6&amp;type=3#background_upgrade_3.0&quot;);">
+        <ui:VisualElement style="flex-grow: 1; height: 12%; background-size: 100% 100%; align-content: center; align-self: auto; justify-content: flex-start; left: auto;">
+            <ui:Label text="SHELL / DEZERTER" name="Titre_Shell" style="width: 60%; align-self: flex-start; align-items: flex-start; align-content: flex-start; top: 15%; left: 1%; -unity-font-definition: url(&quot;project://database/Assets/Font/FiraCode-VariableFont_wght.ttf?fileID=12800000&amp;guid=3a94ab0b374647771adb1a9258b518b6&amp;type=3#FiraCode-VariableFont_wght&quot;); color: rgb(229, 229, 229); font-size: 37px; background-size: 122% 100%; text-overflow: clip;"/>
+        </ui:VisualElement>
+        <ui:ScrollView style="height: 100%; flex-direction: column;">
+            <ui:VisualElement style="flex-grow: 1; width: 100%; height: 100%; flex-direction: row;">
+                <ui:Label text="Label" name="user_info" style="width: 9%; height: auto;"/>
+                <ui:Label text="Label" name="commands" style="width: 90%; height: auto; white-space: pre-wrap; color: rgb(229, 229, 229);"/>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

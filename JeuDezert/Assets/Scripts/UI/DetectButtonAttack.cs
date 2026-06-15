@@ -17,34 +17,78 @@ public class DetectButtonAttack : MonoBehaviour
 
     void OnEnable()
     {
+        // Cherche le UIDocument depuis la racine (un parent qui ne se désactive pas)
         if (uidocumentButton == null) { 
-            uidocumentButton = GetComponent<UIDocument>();
+            uidocumentButton = GetComponentInParent<UIDocument>();
+        }
+        
+        if (uidocumentButton == null)
+        {
+            Debug.LogError("UIDocument pas trouvé!");
+            return;
         }
 
         var root = uidocumentButton.rootVisualElement;
+        if (root == null)
+        {
+            Debug.LogError("rootVisualElement est null!");
+            return;
+        }
+        
         attackbutton = root.Q<Button>("ATTACK");
-        attackbutton.clicked += PressButton;
         
-
-
-
+        Debug.Log($"OnEnable - attackbutton trouvé: {attackbutton != null}");
         
+        if (attackbutton != null)
+        {
+            attackbutton.RegisterCallback<ClickEvent>(OnAttackButtonClick);
+            Debug.Log("Callback enregistré avec RegisterCallback");
+        }
+        else
+        {
+            Debug.LogError("ERREUR: Bouton ATTACK pas trouvé!");
+        }
+        
+        // Réinitialise l'état du contrôleur en cas de réactivation
+        Controller.pressAttack = false;
     }
+        
+
+
+
+        
+    
 
     void OnDisable()
     {
-        attackbutton.clicked -= PressButton;
+        if (attackbutton != null)
+        {
+            attackbutton.UnregisterCallback<ClickEvent>(OnAttackButtonClick);
+        }
+        StopCoroutine(nameof(ResetAttackAfterAnimation));
+        Controller.pressAttack = false;
+    }
+
+    void OnAttackButtonClick(ClickEvent evt)
+    {
+        Debug.Log("OUI ON ATTACK BUTTON CLICK FIRST FUNCTUION");
+        PressButton();
     }
 
     void PressButton()
     {
-    
-        //Debug.Log("YOU ARE PRESSING BUTTON + " + i);
-        //i++;
+        Debug.Log("PressButton appelé!");
+        Debug.Log($"pressAttack actuellement: {Controller.pressAttack}");
+        
         if (!Controller.pressAttack) // Évite de relancer si déjà en attaque
         {
+            Debug.Log("Lancement de l'attaque!");
             Controller.pressAttack = true;
-            StartCoroutine(ResetAttackAfterAnimation());
+            StartCoroutine(nameof(ResetAttackAfterAnimation));
+        }
+        else
+        {
+            Debug.LogWarning("Attaque bloquée car pressAttack = true");
         }
     }
 
