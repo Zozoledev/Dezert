@@ -1,0 +1,10 @@
+:root {
+    -unity-material: url("");
+}
+
+.all {
+    -unity-material: url("project://database/Assets/Test/OldIllusion.shadergraph?fileID=-876546973899608171&guid=daa9cec292ff72776be99f34f3f5ca08&type=3#OldIllusion");
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}

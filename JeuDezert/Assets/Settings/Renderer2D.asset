@@ -80,5 +80,5 @@ MonoBehaviour:
     colorFormat: 0
     format: 0
     bindDepthStencilBuffer: 0
-    blitMaterial: {fileID: -876546973899608171, guid: daa9cec292ff72776be99f34f3f5ca08, type: 3}
+    blitMaterial: {fileID: 2100000, guid: e86419ebfe105c5c394ed67d5a089bca, type: 2}
     blitPassIndex: 0
