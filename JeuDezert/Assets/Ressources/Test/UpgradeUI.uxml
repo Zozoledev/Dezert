@@ -11,7 +11,13 @@
             </ui:VisualElement>
         </ui:ScrollView>
     </ui:VisualElement>
+    <ui:VisualElement name="WindowPlayer" class="OpenWindow" style="flex-grow: 1; position: absolute; width: 25%; height: 50%; top: 29%; left: 5%; background-image: url(&quot;project://database/Assets/TileSet/Window/windows%20upgrade%20.png?fileID=2800000&amp;guid=808ba34442eec36c691b9d43084056cb&amp;type=3#windows upgrade &quot;);">
+        <ui:Image style="width: 91%; height: 90%; top: 5%; left: 5%; background-image: url(&quot;project://database/Assets/Player/player_front_1.0.png?fileID=2800000&amp;guid=ce6d95498a095ee878656442000e8490&amp;type=3#player_front_1.0&quot;);"/>
+    </ui:VisualElement>
+    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 20%; height: 30%; right: 15%; top: 15%; background-image: url(&quot;project://database/Assets/TileSet/Window/windows%20upgrade%20.png?fileID=2800000&amp;guid=808ba34442eec36c691b9d43084056cb&amp;type=3#windows upgrade &quot;);"/>
+    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 20%; height: 30%; right: 43%; top: 47%; background-image: url(&quot;project://database/Assets/TileSet/Window/windows%20upgrade%20.png?fileID=2800000&amp;guid=808ba34442eec36c691b9d43084056cb&amp;type=3#windows upgrade &quot;);"/>
+    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 20%; height: 30%; right: 5%; top: 63%; background-image: url(&quot;project://database/Assets/TileSet/Window/windows%20upgrade%20.png?fileID=2800000&amp;guid=808ba34442eec36c691b9d43084056cb&amp;type=3#windows upgrade &quot;);"/>
     <ui:VisualElement name="VisualElement" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; -unity-material: url(&quot;project://database/Assets/Test/OldIlussionV3.mat?fileID=2100000&amp;guid=e86419ebfe105c5c394ed67d5a089bca&amp;type=2#OldIlussionV3&quot;);">
-        <ui:Button text="Button" style="width: 100%; height: 100%; opacity: 1;"/>
+        <ui:Button text="&#10;" style="width: 0%; height: 0%;"/>
     </ui:VisualElement>
 </ui:UXML>
