@@ -30,6 +30,15 @@ public class AnimatedOpenWindow : MonoBehaviour
      
         }
 
+        var clickableWindows = Ui.rootVisualElement.Query<VisualElement>(className: "window").ToList();
+        foreach (var window in clickableWindows)
+        {
+            window.RegisterCallback<PointerDownEvent>(_ => window.AddToClassList("window--active"));
+            window.RegisterCallback<PointerUpEvent>(_ => window.RemoveFromClassList("window--active"));
+            window.RegisterCallback<PointerLeaveEvent>(_ => window.RemoveFromClassList("window--active"));
+            window.RegisterCallback<PointerCaptureOutEvent>(_ => window.RemoveFromClassList("window--active"));
+        }
+
     }
 
   
@@ -38,9 +47,9 @@ public class AnimatedOpenWindow : MonoBehaviour
         foreach(var window in allWindow){
             Vector3 resolvedScale = window.resolvedStyle.scale.value;
             if(resolvedScale.y < origin){
-                Debug.Log("" + resolvedScale.y);
+                //Debug.Log("" + resolvedScale.y);
                 window.style.scale = new StyleScale(new Vector3(1f, resolvedScale.y + step, 1f)) ;
-                Debug.Log("" + resolvedScale.y);
+                //Debug.Log("" + resolvedScale.y);
 
             }
             

@@ -4,6 +4,11 @@ using UnityEngine.UIElements;
 public class TextScalable : MonoBehaviour
 {
 
+    /*
+
+                TEXTE SUR LE SHELL DANS MENU UPGRADE
+    */
+
     //METTRE SUR UI BUILDER LA TAILLE DE LECRAN EN 2048 * 768
     [SerializeField] private UIDocument uiDocument;
 
@@ -46,6 +51,8 @@ public class TextScalable : MonoBehaviour
         commandes_parts = root.Q<Label>("commands");
         user_info = root.Q<Label>("user_info");
 
+
+
         _background.RegisterCallback<GeometryChangedEvent>(evt => {
             float newWidth = evt.newRect.width;
             _title_shell.style.fontSize = _ratio * newWidth;
@@ -63,7 +70,7 @@ public class TextScalable : MonoBehaviour
         _isuse = false;
         _write_in_progress = false;
 
-        _write_thing =  "test huohguosdfhuohsdfuhfdsiuo";
+        
 
         
     }

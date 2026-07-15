@@ -10,4 +10,34 @@
 }
 
 .OpenWindow {
+    cursor: initial;
+}
+
+.titleUpgrade {
+}
+
+.informationUpgrade {
+}
+
+.dynamicalUpgrade {
+}
+
+.window--active {
+    background-image: url("project://database/Assets/TileSet/Window/windows%20upgrade%20clique%20.png?fileID=2800000&guid=9d00d1c369224fc1c8528a0e5ff0ef5a&type=3#windows upgrade clique ");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+
+.window {
+    background-image: url("project://database/Assets/TileSet/Window/windows%20upgrade%20.png?fileID=2800000&guid=808ba34442eec36c691b9d43084056cb&type=3#windows upgrade ");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+
+.window:hover {
+    background-image: url("project://database/Assets/TileSet/Window/windows%20upgrade%20hover%20.png?fileID=2800000&guid=b7d8c8c3339f973e6a5947cae0417ad1&type=3#windows upgrade hover ");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
 }
