@@ -30,14 +30,7 @@ public class AnimatedOpenWindow : MonoBehaviour
      
         }
 
-        var clickableWindows = Ui.rootVisualElement.Query<VisualElement>(className: "window").ToList();
-        foreach (var window in clickableWindows)
-        {
-            window.RegisterCallback<PointerDownEvent>(_ => window.AddToClassList("window--active"));
-            window.RegisterCallback<PointerUpEvent>(_ => window.RemoveFromClassList("window--active"));
-            window.RegisterCallback<PointerLeaveEvent>(_ => window.RemoveFromClassList("window--active"));
-            window.RegisterCallback<PointerCaptureOutEvent>(_ => window.RemoveFromClassList("window--active"));
-        }
+        
 
     }
 
