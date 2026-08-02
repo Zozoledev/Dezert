@@ -1,9 +1,8 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-public class TextScalable : MonoBehaviour
+public class ShellTextAnimation : MonoBehaviour
 {
-
     /*
 
                 TEXTE SUR LE SHELL DANS MENU UPGRADE
@@ -117,6 +116,4 @@ public class TextScalable : MonoBehaviour
 
 
     }
-
 }
-

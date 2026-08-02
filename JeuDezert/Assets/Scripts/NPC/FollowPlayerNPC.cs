@@ -1,6 +1,8 @@
 using Unity.VisualScripting;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
+using Random = UnityEngine.Random;
 
 
 
@@ -8,6 +10,10 @@ public class FollowPlayerNPC : MonoBehaviour
 {
     [Header("Info Player")]
     [SerializeField] private GameObject PlayerPosition;
+
+    [Header("Info House")]
+    [SerializeField] private GameObject HousePosition;
+
   
 
     [Header("INFO NPC")]
@@ -33,6 +39,7 @@ public class FollowPlayerNPC : MonoBehaviour
         animator = GetComponent<Animator>();
         lastPosition = transform.position;
         PlayerPosition = GameObject.Find("Player");
+        HousePosition = GameObject.Find("HouseColision");
         healthbar = GetComponentInChildren<Bar>();
         CanAttack = true;
         ApplyingDMG = false;
@@ -61,6 +68,13 @@ public class FollowPlayerNPC : MonoBehaviour
         return whereHeMoved;
 
 
+    } 
+
+    public double HowFarFromPlayer(){
+        Vector2 player = PlayerPosition.transform.position;
+        return Math.Sqrt((player.x - transform.position.x) * (player.x - transform.position.x) + (player.y - transform.position.y) * (player.y - transform.position.y));
+
+
     }
 
     void OnDestroy(){
@@ -85,8 +99,12 @@ public class FollowPlayerNPC : MonoBehaviour
         }
 
        
-       if(!Controller.IsInHouse)
+       if(!Controller.IsInHouse && DayController.IsItDay && HowFarFromPlayer() < 15f)
         transform.position = Vector2.MoveTowards(transform.position, new Vector2(PlayerPosition.transform.position.x, PlayerPosition.transform.position.y), speed * Time.deltaTime);
+
+        if(!DayController.IsItDay){
+            transform.position = Vector2.MoveTowards(transform.position, HousePosition.transform.position, speed * Time.deltaTime);
+        }
 
         Vector2 whereHeMoved = ForWalkingAnimation();
         animator.SetFloat("MovingX", whereHeMoved.x);
