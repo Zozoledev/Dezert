@@ -20,8 +20,6 @@ public class DayController : MonoBehaviour
 
     /* Ratio pour passer de jour à nuit avec une animation smooth*/
     private float max_value_opacity = 160f;
-    private float ratio_day_time => max_value_opacity / day_duration;
-    private float ratio_night_time => max_value_opacity / night_duration;
     private float opacity = 0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -49,8 +47,6 @@ public class DayController : MonoBehaviour
         if(!IsItDay && timer >= night_duration){
             IsItDay = !IsItDay;
             timer = 0f;
-
-            opacity -= ratio_night_time;
         }
         if(IsItDay){
             var t = Mathf.Clamp01(timer / day_duration);

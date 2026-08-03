@@ -47,8 +47,14 @@ TagManager:
   - name: Ground
     uniqueID: 2381777963
     locked: 0
+  - name: Player
+    uniqueID: 2672547091
+    locked: 0
   - name: House
     uniqueID: 1660852849
+    locked: 0
+  - name: HouseHealthBar
+    uniqueID: 3539887921
     locked: 0
   - name: BackgroundHouse
     uniqueID: 708071517
@@ -64,9 +70,6 @@ TagManager:
     locked: 0
   - name: Item
     uniqueID: 1711756423
-    locked: 0
-  - name: Player
-    uniqueID: 2672547091
     locked: 0
   m_RenderingLayers:
   - Default
