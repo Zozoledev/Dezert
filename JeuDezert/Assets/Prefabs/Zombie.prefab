@@ -377,6 +377,7 @@ GameObject:
   - component: {fileID: 1297790168939816957}
   - component: {fileID: 8174463475738408581}
   - component: {fileID: 9206530283214595748}
+  - component: {fileID: 8625695883353955518}
   m_Layer: 0
   m_Name: Zombie
   m_TagString: Untagged
@@ -450,7 +451,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1622420205
-  m_SortingLayer: 9
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4390369720938458348, guid: a34fcd2f4723d344c980614c6b0ada66, type: 3}
@@ -498,6 +499,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FollowPlayerNPC
   PlayerPosition: {fileID: 0}
+  HousePosition: {fileID: 0}
+  DayController: {fileID: 0}
+  HouseScripts: {fileID: 0}
   speed: 5
   lastPosition: {x: 0, y: 0}
   animator: {fileID: 0}
@@ -506,6 +510,8 @@ MonoBehaviour:
   ItemCollection:
   - {fileID: 5632238531725201414, guid: 2ab7b28af6b52fc9f85cfc442ca2686e, type: 3}
   - {fileID: 7737169874584386805, guid: 40d8af9b39822b91aacecbc009d5284f, type: 3}
+  CanAttack: 0
+  ApplyingDMG: 0
 --- !u!61 &8174463475738408581
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -566,6 +572,52 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AttackHitboxNPCController
   posHitbox: []
   animator: {fileID: 0}
+--- !u!61 &8625695883353955518
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2842266004720938156}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2.1875, y: 3.625}
+    newSize: {x: 2.1875, y: 3.625}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.1875, y: 3.625}
+  m_EdgeRadius: 0
 --- !u!1 &3485725086704464127
 GameObject:
   m_ObjectHideFlags: 0

@@ -59,7 +59,7 @@ public class DayController : MonoBehaviour
         }
         RI_NightFIlter.color = new Color(0f, 0f, 0f, opacity/255f);
 
-        Debug.Log("TEST WITH OPACITY : " + opacity);
+        //Debug.Log("TEST WITH OPACITY : " + opacity);
 
        
 

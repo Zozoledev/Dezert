@@ -13,7 +13,8 @@ public class FollowPlayerNPC : MonoBehaviour
 
     [Header("Info House")]
     [SerializeField] private GameObject HousePosition;
-
+    public DayController DayController;
+    public HouseController HouseScripts;
   
 
     [Header("INFO NPC")]
@@ -43,6 +44,10 @@ public class FollowPlayerNPC : MonoBehaviour
         healthbar = GetComponentInChildren<Bar>();
         CanAttack = true;
         ApplyingDMG = false;
+
+        /* Getting Scritps*/
+        DayController = HousePosition.GetComponent<DayController>();
+        HouseScripts = HousePosition.GetComponent<HouseController>();
         
        
         
@@ -92,10 +97,16 @@ public class FollowPlayerNPC : MonoBehaviour
     {
 
         if(ApplyingDMG){
-            Controller.gettingTouch(dmg);
+            if(DayController.IsItDay){
+                Controller.gettingTouch(dmg);            
+
+            }else{
+                HouseScripts.gettingTouch(dmg);
+            }
             CanAttack = false;
             ApplyingDMG = false;
             StartCoroutine(ResetReceiveDamage());
+            
         }
 
        

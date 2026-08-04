@@ -30,6 +30,8 @@ public class ApplyingDamage : MonoBehaviour
             _playerIsinTrigger = true;
         }
 
+        Debug.Log("AT NPC" + collision.gameObject.name);
+
     }
 
     private void OnTriggerExit2D(Collider2D collision){
