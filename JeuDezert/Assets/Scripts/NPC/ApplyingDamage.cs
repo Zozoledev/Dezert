@@ -7,6 +7,7 @@ public class ApplyingDamage : MonoBehaviour
     private bool _canReceiveDamage;
     private FollowPlayerNPC  _parentScript;
     private bool _playerIsinTrigger;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -30,7 +31,9 @@ public class ApplyingDamage : MonoBehaviour
             _playerIsinTrigger = true;
         }
 
-        Debug.Log("AT NPC" + collision.gameObject.name);
+        
+
+        //Debug.Log("AT NPC" + collision.gameObject.name);
 
     }
 
@@ -38,5 +41,8 @@ public class ApplyingDamage : MonoBehaviour
         if(collision.gameObject.name == "Player"){
             _playerIsinTrigger = false;
         }
+
+        
+
     }
 }

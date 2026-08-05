@@ -30,6 +30,8 @@ public class FollowPlayerNPC : MonoBehaviour
     public List<GameObject> ItemCollection;
     public bool CanAttack;
     public bool ApplyingDMG;
+
+    public bool TowardHouse; // pour que le npc s'arrete quand il est dans la hitbox de la maison
     
     
 
@@ -48,6 +50,8 @@ public class FollowPlayerNPC : MonoBehaviour
         /* Getting Scritps*/
         DayController = HousePosition.GetComponent<DayController>();
         HouseScripts = HousePosition.GetComponent<HouseController>();
+
+
         
        
         
@@ -96,6 +100,10 @@ public class FollowPlayerNPC : MonoBehaviour
     void Update()
     {
 
+        if(TowardHouse && !DayController.IsItDay && CanAttack){
+            ApplyingDMG = true;
+        }
+
         if(ApplyingDMG){
             if(DayController.IsItDay){
                 Controller.gettingTouch(dmg);            
@@ -113,9 +121,10 @@ public class FollowPlayerNPC : MonoBehaviour
        if(!Controller.IsInHouse && DayController.IsItDay && HowFarFromPlayer() < 15f)
         transform.position = Vector2.MoveTowards(transform.position, new Vector2(PlayerPosition.transform.position.x, PlayerPosition.transform.position.y), speed * Time.deltaTime);
 
-        if(!DayController.IsItDay){
+        if(!DayController.IsItDay && !TowardHouse){
             transform.position = Vector2.MoveTowards(transform.position, HousePosition.transform.position, speed * Time.deltaTime);
         }
+
 
         Vector2 whereHeMoved = ForWalkingAnimation();
         animator.SetFloat("MovingX", whereHeMoved.x);
@@ -136,5 +145,13 @@ public class FollowPlayerNPC : MonoBehaviour
 
 
 
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision){
+        if(collision.gameObject.name == "HouseColision") TowardHouse = true;
+    }
+
+    private void OnTriggerExit2D(Collider2D collision){
+         if(collision.gameObject.name == "HouseColision") TowardHouse = false;
     }
 }

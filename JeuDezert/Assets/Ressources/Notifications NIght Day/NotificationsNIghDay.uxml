@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Ressources/Notifications%20NIght%20Day/NotificationNightDay.uss?fileID=7433441132597879392&amp;guid=7096817389f4f1e8eaecf5c9a30ac480&amp;type=3#NotificationNightDay"/>
+    <ui:Label text=" NIGHT TIME" class="middle" style="font-size: 200px;"/>
+</ui:UXML>
