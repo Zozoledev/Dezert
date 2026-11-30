@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: ed3dbdb81af7f424dbf2ef8d7fcb5623
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6246446769039123484
+    second: Firelord_Cast1_0
+  - first:
+      213: -8831575278886965127
+    second: Firelord_Cast1_1
+  - first:
+      213: -4602380697886789014
+    second: Firelord_Cast1_2
+  - first:
+      213: 6466935304417605308
+    second: Firelord_Cast1_3
+  - first:
+      213: 241033194191762921
+    second: Firelord_Cast1_4
+  - first:
+      213: 4834818053666480023
+    second: Firelord_Cast1_5
+  - first:
+      213: -3032467903154750106
+    second: Firelord_Cast1_6
+  - first:
+      213: -7850021209842815457
+    second: Firelord_Cast1_7
+  - first:
+      213: 1977469107375717187
+    second: Firelord_Cast1_8
+  - first:
+      213: 5118149605724668840
+    second: Firelord_Cast1_9
+  - first:
+      213: 2413942127727940571
+    second: Firelord_Cast1_10
+  - first:
+      213: 8762000548239718752
+    second: Firelord_Cast1_11
+  - first:
+      213: 3841895031821104572
+    second: Firelord_Cast1_12
+  - first:
+      213: 568131763362067076
+    second: Firelord_Cast1_13
+  - first:
+      213: -9184173400385813605
+    second: Firelord_Cast1_14
+  - first:
+      213: -4137897000638158507
+    second: Firelord_Cast1_15
+  - first:
+      213: 1742938146966489053
+    second: Firelord_Cast1_16
+  - first:
+      213: 3690533422834298452
+    second: Firelord_Cast1_17
+  - first:
+      213: 3178079846398693879
+    second: Firelord_Cast1_18
+  - first:
+      213: 1942884812590935511
+    second: Firelord_Cast1_19
+  - first:
+      213: -4839607758715833260
+    second: Firelord_Cast1_20
+  - first:
+      213: -3733090132710979565
+    second: Firelord_Cast1_21
+  - first:
+      213: 2863729125524256570
+    second: Firelord_Cast1_22
+  - first:
+      213: -1513552449339520856
+    second: Firelord_Cast1_23
+  - first:
+      213: 6463095937771783395
+    second: Firelord_Cast1_24
+  - first:
+      213: -2612779994208208322
+    second: Firelord_Cast1_25
+  - first:
+      213: 3624728432612572044
+    second: Firelord_Cast1_26
+  - first:
+      213: 8616151845470112761
+    second: Firelord_Cast1_27
+  - first:
+      213: 2318185333364871014
+    second: Firelord_Cast1_28
+  - first:
+      213: 5916377770113362048
+    second: Firelord_Cast1_29
+  - first:
+      213: 7178087847071528225
+    second: Firelord_Cast1_30
+  - first:
+      213: -865307739656606980
+    second: Firelord_Cast1_31
+  - first:
+      213: 378303990126915562
+    second: Firelord_Cast1_32
+  - first:
+      213: 4111806763063957691
+    second: Firelord_Cast1_33
+  - first:
+      213: -6551950804047867811
+    second: Firelord_Cast1_34
+  - first:
+      213: -5875348554673359127
+    second: Firelord_Cast1_35
+  - first:
+      213: 1792006161675969498
+    second: Firelord_Cast1_36
+  - first:
+      213: 867499790637571236
+    second: Firelord_Cast1_37
+  - first:
+      213: 7823942715920527920
+    second: Firelord_Cast1_38
+  - first:
+      213: -5628678038830874438
+    second: Firelord_Cast1_39
+  - first:
+      213: 4437915845647434952
+    second: Firelord_Cast1_40
+  - first:
+      213: 3294037507865668010
+    second: Firelord_Cast1_41
+  - first:
+      213: -8559873624585308592
+    second: Firelord_Cast1_42
+  - first:
+      213: -1291934218885069654
+    second: Firelord_Cast1_43
+  - first:
+      213: 5211771159176983539
+    second: Firelord_Cast1_44
+  - first:
+      213: 456070729932584351
+    second: Firelord_Cast1_45
+  - first:
+      213: 7814928241732299923
+    second: Firelord_Cast1_46
+  - first:
+      213: 3947549196193338
+    second: Firelord_Cast1_47
+  - first:
+      213: 3902941128710661109
+    second: Firelord_Cast1_48
+  - first:
+      213: -2082982582404138170
+    second: Firelord_Cast1_49
+  - first:
+      213: -3145861747737088332
+    second: Firelord_Cast1_50
+  - first:
+      213: 3584551987145490528
+    second: Firelord_Cast1_51
+  - first:
+      213: -6114746322046257656
+    second: Firelord_Cast1_52
+  - first:
+      213: -858107388240874434
+    second: Firelord_Cast1_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Firelord_Cast1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 144
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb590732c92059a0800000000000000
+      internalID: -6246446769039123484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 171
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97032d65311ff6580800000000000000
+      internalID: -8831575278886965127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_2
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 176
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f755c32f0120c0800000000000000
+      internalID: -4602380697886789014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 171
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb67e35656b2fb950800000000000000
+      internalID: 6466935304417605308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_4
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 144
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5b0eeb962585300800000000000000
+      internalID: 241033194191762921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_5
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 144
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f9f626769b81340800000000000000
+      internalID: 4834818053666480023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 170
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dffaf32828ae5d0800000000000000
+      internalID: -3032467903154750106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_7
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 176
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e69040d4f1f0390800000000000000
+      internalID: -7850021209842815457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 170
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b30731da1617b10800000000000000
+      internalID: 1977469107375717187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 144
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3468403f1570740800000000000000
+      internalID: 5118149605724668840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_10
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 171
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd31397539b008120800000000000000
+      internalID: 2413942127727940571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_11
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 177
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0693b975311e89970800000000000000
+      internalID: 8762000548239718752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_12
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 171
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5f80c1d27215530800000000000000
+      internalID: 3841895031821104572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_13
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 160
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482ffc424d862e700800000000000000
+      internalID: 568131763362067076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_14
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 160
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b938962c3f24b8080800000000000000
+      internalID: -9184173400385813605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_15
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 96
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559eec7f99c3396c0800000000000000
+      internalID: -4137897000638158507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_16
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd74a6b9209203810800000000000000
+      internalID: 1742938146966489053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_17
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 122
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45eaeb34898673330800000000000000
+      internalID: 3690533422834298452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_18
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 96
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f11c6838ceca1c20800000000000000
+      internalID: 3178079846398693879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 127
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddebf5717386fa10800000000000000
+      internalID: 1942884812590935511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_20
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 121
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454b481826246dcb0800000000000000
+      internalID: -4839607758715833260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_21
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 96
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3180f359d46613cc0800000000000000
+      internalID: -3733090132710979565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3730db87720eb720800000000000000
+      internalID: 2863729125524256570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_23
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 121
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a802340118cefae0800000000000000
+      internalID: -1513552449339520856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_24
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 96
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e44820338781b950800000000000000
+      internalID: 6463095937771783395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_25
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 129
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3af8f8307a8dbbd0800000000000000
+      internalID: -2612779994208208322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_26
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 122
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b71290e4f9d4230800000000000000
+      internalID: 3624728432612572044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 74
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb82100478b29770800000000000000
+      internalID: 8616151845470112761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 48
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fcbb64749db2020800000000000000
+      internalID: 2318185333364871014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_29
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 80
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088ef905c323b1250800000000000000
+      internalID: 5916377770113362048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_30
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 73
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1253f33add0bd9360800000000000000
+      internalID: 7178087847071528225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_31
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 48
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa2f54023fcdf3f0800000000000000
+      internalID: -865307739656606980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_32
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 79
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefa0a48971004500800000000000000
+      internalID: 378303990126915562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 73
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8d9793772101930800000000000000
+      internalID: 4111806763063957691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_34
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 48
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5054ea157bc215a0800000000000000
+      internalID: -6551950804047867811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_35
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 80
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6f6135e91967ea0800000000000000
+      internalID: -5875348554673359127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_36
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 74
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3e10e0c1c7ed810800000000000000
+      internalID: 1792006161675969498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_37
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 48
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac9daf967af90c00800000000000000
+      internalID: 867499790637571236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_38
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 81
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032b275727a349c60800000000000000
+      internalID: 7823942715920527920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_39
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0817c452be2e1b0800000000000000
+      internalID: -5628678038830874438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_40
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c484e2d2f4a69d30800000000000000
+      internalID: 4437915845647434952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_41
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 32
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9652d29a5c6bd20800000000000000
+      internalID: 3294037507865668010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_42
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0567b546a48353980800000000000000
+      internalID: -8559873624585308592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_43
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa40f224ca0221ee0800000000000000
+      internalID: -1291934218885069654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_44
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3be51914ee35840800000000000000
+      internalID: 5211771159176983539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_45
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 26
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95b51a99e9445600800000000000000
+      internalID: 456070729932584351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_46
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 32
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c2f91a4d3347c60800000000000000
+      internalID: 7814928241732299923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_47
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 26
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e829b66460e0000800000000000000
+      internalID: 3947549196193338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_48
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3af0427480a2630800000000000000
+      internalID: 3902941128710661109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_49
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bb97e9062c713e0800000000000000
+      internalID: -2082982582404138170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_50
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be24ad6867a754d0800000000000000
+      internalID: -3145861747737088332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_51
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0604ab06a03eeb130800000000000000
+      internalID: 3584551987145490528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_52
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 16
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8067ece0e9e042ba0800000000000000
+      internalID: -6114746322046257656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Cast1_53
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 16
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34b3c870e36714f0800000000000000
+      internalID: -858107388240874434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Firelord_Cast1_0: -6246446769039123484
+      Firelord_Cast1_1: -8831575278886965127
+      Firelord_Cast1_10: 2413942127727940571
+      Firelord_Cast1_11: 8762000548239718752
+      Firelord_Cast1_12: 3841895031821104572
+      Firelord_Cast1_13: 568131763362067076
+      Firelord_Cast1_14: -9184173400385813605
+      Firelord_Cast1_15: -4137897000638158507
+      Firelord_Cast1_16: 1742938146966489053
+      Firelord_Cast1_17: 3690533422834298452
+      Firelord_Cast1_18: 3178079846398693879
+      Firelord_Cast1_19: 1942884812590935511
+      Firelord_Cast1_2: -4602380697886789014
+      Firelord_Cast1_20: -4839607758715833260
+      Firelord_Cast1_21: -3733090132710979565
+      Firelord_Cast1_22: 2863729125524256570
+      Firelord_Cast1_23: -1513552449339520856
+      Firelord_Cast1_24: 6463095937771783395
+      Firelord_Cast1_25: -2612779994208208322
+      Firelord_Cast1_26: 3624728432612572044
+      Firelord_Cast1_27: 8616151845470112761
+      Firelord_Cast1_28: 2318185333364871014
+      Firelord_Cast1_29: 5916377770113362048
+      Firelord_Cast1_3: 6466935304417605308
+      Firelord_Cast1_30: 7178087847071528225
+      Firelord_Cast1_31: -865307739656606980
+      Firelord_Cast1_32: 378303990126915562
+      Firelord_Cast1_33: 4111806763063957691
+      Firelord_Cast1_34: -6551950804047867811
+      Firelord_Cast1_35: -5875348554673359127
+      Firelord_Cast1_36: 1792006161675969498
+      Firelord_Cast1_37: 867499790637571236
+      Firelord_Cast1_38: 7823942715920527920
+      Firelord_Cast1_39: -5628678038830874438
+      Firelord_Cast1_4: 241033194191762921
+      Firelord_Cast1_40: 4437915845647434952
+      Firelord_Cast1_41: 3294037507865668010
+      Firelord_Cast1_42: -8559873624585308592
+      Firelord_Cast1_43: -1291934218885069654
+      Firelord_Cast1_44: 5211771159176983539
+      Firelord_Cast1_45: 456070729932584351
+      Firelord_Cast1_46: 7814928241732299923
+      Firelord_Cast1_47: 3947549196193338
+      Firelord_Cast1_48: 3902941128710661109
+      Firelord_Cast1_49: -2082982582404138170
+      Firelord_Cast1_5: 4834818053666480023
+      Firelord_Cast1_50: -3145861747737088332
+      Firelord_Cast1_51: 3584551987145490528
+      Firelord_Cast1_52: -6114746322046257656
+      Firelord_Cast1_53: -858107388240874434
+      Firelord_Cast1_6: -3032467903154750106
+      Firelord_Cast1_7: -7850021209842815457
+      Firelord_Cast1_8: 1977469107375717187
+      Firelord_Cast1_9: 5118149605724668840
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

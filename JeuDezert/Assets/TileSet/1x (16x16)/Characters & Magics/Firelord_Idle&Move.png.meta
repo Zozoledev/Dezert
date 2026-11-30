@@ -1,0 +1,3835 @@
+fileFormatVersion: 2
+guid: 1bfe78eb68f50d64da5e33e8199c664e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8262392270543446049
+    second: Firelord_Idle&Move_0
+  - first:
+      213: -7543459286634824478
+    second: Firelord_Idle&Move_1
+  - first:
+      213: -2321809374325446551
+    second: Firelord_Idle&Move_2
+  - first:
+      213: -4646385197763141356
+    second: Firelord_Idle&Move_3
+  - first:
+      213: 5350146935724611786
+    second: Firelord_Idle&Move_4
+  - first:
+      213: 6948958769675925939
+    second: Firelord_Idle&Move_5
+  - first:
+      213: -4290738620907708642
+    second: Firelord_Idle&Move_6
+  - first:
+      213: 4363100918769079604
+    second: Firelord_Idle&Move_7
+  - first:
+      213: -3233018626387853522
+    second: Firelord_Idle&Move_8
+  - first:
+      213: 4096958863894398405
+    second: Firelord_Idle&Move_9
+  - first:
+      213: -1817425690142531476
+    second: Firelord_Idle&Move_10
+  - first:
+      213: 6896792383282129413
+    second: Firelord_Idle&Move_11
+  - first:
+      213: 3950247983244660185
+    second: Firelord_Idle&Move_12
+  - first:
+      213: -4785321999170310445
+    second: Firelord_Idle&Move_13
+  - first:
+      213: 8991810303802306084
+    second: Firelord_Idle&Move_14
+  - first:
+      213: 1248216454086568339
+    second: Firelord_Idle&Move_15
+  - first:
+      213: -6877003500772171413
+    second: Firelord_Idle&Move_16
+  - first:
+      213: -8143016584721789829
+    second: Firelord_Idle&Move_17
+  - first:
+      213: 590144016490861385
+    second: Firelord_Idle&Move_18
+  - first:
+      213: -1265830475904847586
+    second: Firelord_Idle&Move_19
+  - first:
+      213: 5268790850812182218
+    second: Firelord_Idle&Move_20
+  - first:
+      213: 8117425400968839703
+    second: Firelord_Idle&Move_21
+  - first:
+      213: 6064363164450706618
+    second: Firelord_Idle&Move_22
+  - first:
+      213: 3415450176331268518
+    second: Firelord_Idle&Move_23
+  - first:
+      213: -8034262086426469627
+    second: Firelord_Idle&Move_24
+  - first:
+      213: -3835621646188716972
+    second: Firelord_Idle&Move_25
+  - first:
+      213: -6819207200608012571
+    second: Firelord_Idle&Move_26
+  - first:
+      213: -5074918107511128033
+    second: Firelord_Idle&Move_27
+  - first:
+      213: 2259760299925491701
+    second: Firelord_Idle&Move_28
+  - first:
+      213: -8465095643151706437
+    second: Firelord_Idle&Move_29
+  - first:
+      213: -4996344371027875521
+    second: Firelord_Idle&Move_30
+  - first:
+      213: -3667795478656918731
+    second: Firelord_Idle&Move_31
+  - first:
+      213: 8084999846641082720
+    second: Firelord_Idle&Move_32
+  - first:
+      213: -6653376506673847277
+    second: Firelord_Idle&Move_33
+  - first:
+      213: 3578290383853247013
+    second: Firelord_Idle&Move_34
+  - first:
+      213: -4322477238039117597
+    second: Firelord_Idle&Move_35
+  - first:
+      213: -6318232575796188766
+    second: Firelord_Idle&Move_36
+  - first:
+      213: -7885432332939471856
+    second: Firelord_Idle&Move_37
+  - first:
+      213: 9048407835069435795
+    second: Firelord_Idle&Move_38
+  - first:
+      213: -7856864370288005184
+    second: Firelord_Idle&Move_39
+  - first:
+      213: 2619924592336390834
+    second: Firelord_Idle&Move_40
+  - first:
+      213: 5943190554652645705
+    second: Firelord_Idle&Move_41
+  - first:
+      213: -3557014479431250387
+    second: Firelord_Idle&Move_42
+  - first:
+      213: 7822743279409189984
+    second: Firelord_Idle&Move_43
+  - first:
+      213: 4570947610988874016
+    second: Firelord_Idle&Move_44
+  - first:
+      213: 8833653080937998429
+    second: Firelord_Idle&Move_45
+  - first:
+      213: -1078214960271997517
+    second: Firelord_Idle&Move_46
+  - first:
+      213: -7402849062334340314
+    second: Firelord_Idle&Move_47
+  - first:
+      213: -749896466941607034
+    second: Firelord_Idle&Move_48
+  - first:
+      213: 8205753291411486937
+    second: Firelord_Idle&Move_49
+  - first:
+      213: 5980911222943659259
+    second: Firelord_Idle&Move_50
+  - first:
+      213: 3599842670239484553
+    second: Firelord_Idle&Move_51
+  - first:
+      213: -5415529767924365612
+    second: Firelord_Idle&Move_52
+  - first:
+      213: 938900893719682224
+    second: Firelord_Idle&Move_53
+  - first:
+      213: -3166478613053661002
+    second: Firelord_Idle&Move_54
+  - first:
+      213: -3398472676025931771
+    second: Firelord_Idle&Move_55
+  - first:
+      213: -7858095496397397356
+    second: Firelord_Idle&Move_56
+  - first:
+      213: 5541228203137875997
+    second: Firelord_Idle&Move_57
+  - first:
+      213: -7988742546611343202
+    second: Firelord_Idle&Move_58
+  - first:
+      213: -3400102094218055179
+    second: Firelord_Idle&Move_59
+  - first:
+      213: 8166723100396493773
+    second: Firelord_Idle&Move_60
+  - first:
+      213: 697752718694903831
+    second: Firelord_Idle&Move_61
+  - first:
+      213: -5718379643120489179
+    second: Firelord_Idle&Move_62
+  - first:
+      213: 8166156469569280255
+    second: Firelord_Idle&Move_63
+  - first:
+      213: 2402975562553505645
+    second: Firelord_Idle&Move_64
+  - first:
+      213: 5364709924760968508
+    second: Firelord_Idle&Move_65
+  - first:
+      213: 7717911471994370112
+    second: Firelord_Idle&Move_66
+  - first:
+      213: 8408377906944387895
+    second: Firelord_Idle&Move_67
+  - first:
+      213: -2730532163137656064
+    second: Firelord_Idle&Move_68
+  - first:
+      213: 6765523610196721512
+    second: Firelord_Idle&Move_69
+  - first:
+      213: 9118797043025554174
+    second: Firelord_Idle&Move_70
+  - first:
+      213: 7425125179936127151
+    second: Firelord_Idle&Move_71
+  - first:
+      213: 139528852194197814
+    second: Firelord_Idle&Move_72
+  - first:
+      213: -7760304704244389579
+    second: Firelord_Idle&Move_73
+  - first:
+      213: 5946287606733078701
+    second: Firelord_Idle&Move_74
+  - first:
+      213: -3991895407714046860
+    second: Firelord_Idle&Move_75
+  - first:
+      213: -442426039358123401
+    second: Firelord_Idle&Move_76
+  - first:
+      213: -4990862786219307139
+    second: Firelord_Idle&Move_77
+  - first:
+      213: -246539521457465276
+    second: Firelord_Idle&Move_78
+  - first:
+      213: -4677142175856799630
+    second: Firelord_Idle&Move_79
+  - first:
+      213: -3102781574299050382
+    second: Firelord_Idle&Move_80
+  - first:
+      213: 7932470633326764833
+    second: Firelord_Idle&Move_81
+  - first:
+      213: -3388393712907679758
+    second: Firelord_Idle&Move_82
+  - first:
+      213: 4768163505728098593
+    second: Firelord_Idle&Move_83
+  - first:
+      213: 3269704454508827575
+    second: Firelord_Idle&Move_84
+  - first:
+      213: 6284962297351268750
+    second: Firelord_Idle&Move_85
+  - first:
+      213: 2136678899949431997
+    second: Firelord_Idle&Move_86
+  - first:
+      213: -7127387951510430780
+    second: Firelord_Idle&Move_87
+  - first:
+      213: -5129607491075428672
+    second: Firelord_Idle&Move_88
+  - first:
+      213: 2884086979151961744
+    second: Firelord_Idle&Move_89
+  - first:
+      213: 5516368787742205000
+    second: Firelord_Idle&Move_90
+  - first:
+      213: -5031963157787128111
+    second: Firelord_Idle&Move_91
+  - first:
+      213: 439797131496419303
+    second: Firelord_Idle&Move_92
+  - first:
+      213: -776796503192579389
+    second: Firelord_Idle&Move_93
+  - first:
+      213: -3769921095392231017
+    second: Firelord_Idle&Move_94
+  - first:
+      213: 3785636398300344546
+    second: Firelord_Idle&Move_95
+  - first:
+      213: -6757454119499629742
+    second: Firelord_Idle&Move_96
+  - first:
+      213: -994901748164096167
+    second: Firelord_Idle&Move_97
+  - first:
+      213: -4469514514230874266
+    second: Firelord_Idle&Move_98
+  - first:
+      213: 3510401586877128900
+    second: Firelord_Idle&Move_99
+  - first:
+      213: -4951660513818860829
+    second: Firelord_Idle&Move_100
+  - first:
+      213: 396701523591197952
+    second: Firelord_Idle&Move_101
+  - first:
+      213: 6695434356237067831
+    second: Firelord_Idle&Move_102
+  - first:
+      213: 5987074173094344620
+    second: Firelord_Idle&Move_103
+  - first:
+      213: 6826928431793494272
+    second: Firelord_Idle&Move_104
+  - first:
+      213: 6670100858311329577
+    second: Firelord_Idle&Move_105
+  - first:
+      213: -6258247800318859699
+    second: Firelord_Idle&Move_106
+  - first:
+      213: -2267924533882211916
+    second: Firelord_Idle&Move_107
+  - first:
+      213: 193116959874934096
+    second: Firelord_Idle&Move_108
+  - first:
+      213: 4708204813895340599
+    second: Firelord_Idle&Move_109
+  - first:
+      213: 2369456783511700791
+    second: Firelord_Idle&Move_110
+  - first:
+      213: -8976662863756252336
+    second: Firelord_Idle&Move_111
+  - first:
+      213: -1900732332116943944
+    second: Firelord_Idle&Move_112
+  - first:
+      213: 4238583259138063592
+    second: Firelord_Idle&Move_113
+  - first:
+      213: -481412382821638867
+    second: Firelord_Idle&Move_114
+  - first:
+      213: 3710485333990586766
+    second: Firelord_Idle&Move_115
+  - first:
+      213: 6919498109339946343
+    second: Firelord_Idle&Move_116
+  - first:
+      213: -923262824179679667
+    second: Firelord_Idle&Move_117
+  - first:
+      213: -3094640466096404916
+    second: Firelord_Idle&Move_118
+  - first:
+      213: 7741753104848183512
+    second: Firelord_Idle&Move_119
+  - first:
+      213: -4879201952958887674
+    second: Firelord_Idle&Move_120
+  - first:
+      213: 7027339929614619301
+    second: Firelord_Idle&Move_121
+  - first:
+      213: -8341677140549556342
+    second: Firelord_Idle&Move_122
+  - first:
+      213: -1192067268516189556
+    second: Firelord_Idle&Move_123
+  - first:
+      213: -8019118838570504385
+    second: Firelord_Idle&Move_124
+  - first:
+      213: -1923117523393999831
+    second: Firelord_Idle&Move_125
+  - first:
+      213: -4237039368956657991
+    second: Firelord_Idle&Move_126
+  - first:
+      213: -5671094441142943860
+    second: Firelord_Idle&Move_127
+  - first:
+      213: 5728714479035667796
+    second: Firelord_Idle&Move_128
+  - first:
+      213: -5542763188118008466
+    second: Firelord_Idle&Move_129
+  - first:
+      213: 8668467040341456307
+    second: Firelord_Idle&Move_130
+  - first:
+      213: -5802433497123501286
+    second: Firelord_Idle&Move_131
+  - first:
+      213: -2685693258218877289
+    second: Firelord_Idle&Move_132
+  - first:
+      213: -3773763121452619944
+    second: Firelord_Idle&Move_133
+  - first:
+      213: 476611539177748626
+    second: Firelord_Idle&Move_134
+  - first:
+      213: 3605369892819905979
+    second: Firelord_Idle&Move_135
+  - first:
+      213: 6490545010090817283
+    second: Firelord_Idle&Move_136
+  - first:
+      213: 331194696666858787
+    second: Firelord_Idle&Move_137
+  - first:
+      213: -5898783215970661684
+    second: Firelord_Idle&Move_138
+  - first:
+      213: 2144098021882639990
+    second: Firelord_Idle&Move_139
+  - first:
+      213: 1208961700759712745
+    second: Firelord_Idle&Move_140
+  - first:
+      213: -850311730440924541
+    second: Firelord_Idle&Move_141
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120eca87ef9e9a270800000000000000
+      internalID: 8262392270543446049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec728aeebf305790800000000000000
+      internalID: -7543459286634824478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968e82feca647cfd0800000000000000
+      internalID: -2321809374325446551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_3
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411e1bdb749b48fb0800000000000000
+      internalID: -4646385197763141356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac89200ba4a8f3a40800000000000000
+      internalID: 5350146935724611786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b97e511f29af6060800000000000000
+      internalID: 6948958769675925939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 145
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f1fb425fb3474c0800000000000000
+      internalID: -4290738620907708642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435596e3b29dc8c30800000000000000
+      internalID: 4363100918769079604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_8
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f3ee540b20223d0800000000000000
+      internalID: -3233018626387853522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_9
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c540dd41625bd830800000000000000
+      internalID: 4096958863894398405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_10
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 145
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60a265c6f437c6e0800000000000000
+      internalID: -1817425690142531476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aa62fb12456bf50800000000000000
+      internalID: 6896792383282129413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_12
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd40088c9912d630800000000000000
+      internalID: 3950247983244660185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_13
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de6797defe179db0800000000000000
+      internalID: -4785321999170310445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_14
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 146
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e65d5a4d359cc70800000000000000
+      internalID: 8991810303802306084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399a0ac604e825110800000000000000
+      internalID: 1248216454086568339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_16
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b616b5180c9ff80a0800000000000000
+      internalID: -6877003500772171413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_17
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c0b8b4f813efe80800000000000000
+      internalID: -8143016584721789829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_18
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 146
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94392453bdc903800800000000000000
+      internalID: 590144016490861385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_19
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11f3d983edde6ee0800000000000000
+      internalID: -1265830475904847586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acefc721d518e1940800000000000000
+      internalID: 5268790850812182218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_21
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7120b7be463e6a070800000000000000
+      internalID: 8117425400968839703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_22
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 145
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab45c0eea22f82450800000000000000
+      internalID: 6064363164450706618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_23
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1454ce6dd166f20800000000000000
+      internalID: 3415450176331268518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_24
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b59222331908090800000000000000
+      internalID: -8034262086426469627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_25
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c5f1e4f6225cac0800000000000000
+      internalID: -3835621646188716972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_26
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 145
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e639f54e2f4d51a0800000000000000
+      internalID: -6819207200608012571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_27
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 169
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f100a998ed44299b0800000000000000
+      internalID: -5074918107511128033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_28
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffc69225084c5f10800000000000000
+      internalID: 2259760299925491701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_29
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 170
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb65c30dc50f58a80800000000000000
+      internalID: -8465095643151706437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_30
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f396c5d244b69aab0800000000000000
+      internalID: -4996344371027875521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_31
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 144
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bded9e17f591dc0800000000000000
+      internalID: -3667795478656918731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_32
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061212c3680b33070800000000000000
+      internalID: 8084999846641082720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_33
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314a6ca71557aa3a0800000000000000
+      internalID: -6653376506673847277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_34
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 144
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ad4c04524a8a130800000000000000
+      internalID: 3578290383853247013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_35
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e087fc7ad97304c0800000000000000
+      internalID: -4322477238039117597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_36
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9ed5f92f02158a0800000000000000
+      internalID: -6318232575796188766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_37
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01453ce6211519290800000000000000
+      internalID: -7885432332939471856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_38
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fcc284cf6629d70800000000000000
+      internalID: 9048407835069435795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_39
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf6f809b7fc6f290800000000000000
+      internalID: -7856864370288005184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba45882987db5420800000000000000
+      internalID: 2619924592336390834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_41
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949178232547a7250800000000000000
+      internalID: 5943190554652645705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_42
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e44944d22f2aec0800000000000000
+      internalID: -3557014479431250387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_43
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0645242e097ff8c60800000000000000
+      internalID: 7822743279409189984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_44
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02989ef52a44f6f30800000000000000
+      internalID: 4570947610988874016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_45
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d582856aca0779a70800000000000000
+      internalID: 8833653080937998429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_46
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 96
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5c97dc4396901f0800000000000000
+      internalID: -1078214960271997517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_47
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 121
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6236ab1fffbc34990800000000000000
+      internalID: -7402849062334340314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_48
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 96
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68300ade225d795f0800000000000000
+      internalID: -749896466941607034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_49
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 121
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8f2118421b0e170800000000000000
+      internalID: 8205753291411486937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_50
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 97
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf434bca117700350800000000000000
+      internalID: 5980911222943659259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_51
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 122
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a0be6f5d535f130800000000000000
+      internalID: 3599842670239484553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_52
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 97
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d680586e5c28d4b0800000000000000
+      internalID: -5415529767924365612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_53
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 122
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc55796365a70d00800000000000000
+      internalID: 938900893719682224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_54
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 98
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0a0186a786e04d0800000000000000
+      internalID: -3166478613053661002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_55
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 122
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5086a966b1336d0d0800000000000000
+      internalID: -3398472676025931771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_56
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 98
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492e22ea7cf62f290800000000000000
+      internalID: -7858095496397397356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 122
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c86b21b566ec40800000000000000
+      internalID: 5541228203137875997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_58
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 97
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e907e23eaf8422190800000000000000
+      internalID: -7988742546611343202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_59
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1321ae82960d0d0800000000000000
+      internalID: -3400102094218055179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_60
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 121
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb1c120467065170800000000000000
+      internalID: 8166723100396493773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_61
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 97
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7107fda966aeea900800000000000000
+      internalID: 697752718694903831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_62
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 121
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d6af8030c34a0b0800000000000000
+      internalID: -5718379643120489179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_63
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff85fecfa04045170800000000000000
+      internalID: 8166156469569280255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6732f9ea85195120800000000000000
+      internalID: 2402975562553505645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_65
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dd36cc047437a40800000000000000
+      internalID: 5364709924760968508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_66
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048f220b7978b1b60800000000000000
+      internalID: 7717911471994370112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_67
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ba9a8282f80b470800000000000000
+      internalID: 8408377906944387895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_68
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ba660f6733b1ad0800000000000000
+      internalID: -2730532163137656064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_69
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f3b41d0e7f3ed50800000000000000
+      internalID: 6765523610196721512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_70
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaab60e8997c8e70800000000000000
+      internalID: 9118797043025554174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_71
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 73
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8b6ead2085b0760800000000000000
+      internalID: 7425125179936127151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 48
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63104f670c4bfe100800000000000000
+      internalID: 139528852194197814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_73
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 73
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53968b2ccfbdd4490800000000000000
+      internalID: -7760304704244389579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_74
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 48
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da002a3d215758250800000000000000
+      internalID: 5946287606733078701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_75
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 74
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ce0b2d640f998c0800000000000000
+      internalID: -3991895407714046860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_76
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 49
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7721dac7cdf2cd9f0800000000000000
+      internalID: -442426039358123401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_77
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 74
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f8ea81db4ecbab0800000000000000
+      internalID: -4990862786219307139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_78
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 49
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448de688c9d149cf0800000000000000
+      internalID: -246539521457465276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_79
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 74
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270de0cb8f3771fb0800000000000000
+      internalID: -4677142175856799630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_80
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 50
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e1740f894b0f4d0800000000000000
+      internalID: -3102781574299050382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_81
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 74
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e8a2530cc51e60800000000000000
+      internalID: 7932470633326764833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_82
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 50
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f788feded10af0d0800000000000000
+      internalID: -3388393712907679758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_83
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 73
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12197e5127beb2240800000000000000
+      internalID: 4768163505728098593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_84
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 79
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3d283b0e2506d20800000000000000
+      internalID: 3269704454508827575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_85
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 49
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89685809eba83750800000000000000
+      internalID: 6284962297351268750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_86
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 73
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcee8e832207ad10800000000000000
+      internalID: 2136678899949431997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_87
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 49
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb52ddab6e661d90800000000000000
+      internalID: -7127387951510430780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_88
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce24492a29ffc8b0800000000000000
+      internalID: -5129607491075428672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_89
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e9ea5b3d5560820800000000000000
+      internalID: 2884086979151961744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_90
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8442d6b7f241e8c40800000000000000
+      internalID: 5516368787742205000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_91
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dece312b20ea2ab0800000000000000
+      internalID: -5031963157787128111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_92
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef641439297a1600800000000000000
+      internalID: 439797131496419303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_93
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2d07c22b34835f0800000000000000
+      internalID: -776796503192579389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_94
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79105e5dcbc8eabc0800000000000000
+      internalID: -3769921095392231017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_95
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e03b714f38498430800000000000000
+      internalID: 3785636398300344546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_96
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b7935e743b832a0800000000000000
+      internalID: -6757454119499629742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_97
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f834a91266132f0800000000000000
+      internalID: -994901748164096167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_98
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fe0d4da3819f1c0800000000000000
+      internalID: -4469514514230874266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_99
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c067c4f4a377b030800000000000000
+      internalID: 3510401586877128900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_100
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2af796ffa284bb0800000000000000
+      internalID: -4951660513818860829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_101
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00572831fed518500800000000000000
+      internalID: 396701523591197952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_102
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736e474b216faec50800000000000000
+      internalID: 6695434356237067831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_103
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca734335d3c561350800000000000000
+      internalID: 5987074173094344620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_104
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009d014fc3f1ebe50800000000000000
+      internalID: 6826928431793494272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_105
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927cca31465f09c50800000000000000
+      internalID: 6670100858311329577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_106
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46ef9188cc3629a0800000000000000
+      internalID: -6258247800318859699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_107
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1be8407a6b680e0800000000000000
+      internalID: -2267924533882211916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_108
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055e2711ad61ea200800000000000000
+      internalID: 193116959874934096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_109
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73214064557e65140800000000000000
+      internalID: 4708204813895340599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_110
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 2
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735cad3046002e020800000000000000
+      internalID: 2369456783511700791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_111
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b2e519fac7c6380800000000000000
+      internalID: -8976662863756252336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_112
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbd113b30e3f95e0800000000000000
+      internalID: -1900732332116943944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_113
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec77d7640972da30800000000000000
+      internalID: 4238583259138063592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_114
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 2
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d117b0dfda159f0800000000000000
+      internalID: -481412382821638867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_115
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e893ec490ca4e7330800000000000000
+      internalID: 3710485333990586766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_116
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dc13f8edef60060800000000000000
+      internalID: 6919498109339946343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_117
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e32726a59ef23f0800000000000000
+      internalID: -923262824179679667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_118
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4646c664e0ad05d0800000000000000
+      internalID: -3094640466096404916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_119
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0e0496e6b307b60800000000000000
+      internalID: 7741753104848183512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_120
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6094e76cca7994cb0800000000000000
+      internalID: -4879201952958887674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_121
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2199cfe60268160800000000000000
+      internalID: 7027339929614619301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_122
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a872c8636d86c3c80800000000000000
+      internalID: -8341677140549556342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_123
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ae8b7922de47fe0800000000000000
+      internalID: -1192067268516189556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_124
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fac5747ed56b090800000000000000
+      internalID: -8019118838570504385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_125
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c85c43dc6bf45e0800000000000000
+      internalID: -1923117523393999831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_126
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be3ef984230335c0800000000000000
+      internalID: -4237039368956657991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_127
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f7bfb07a93c41b0800000000000000
+      internalID: -5671094441142943860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_128
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455de86777b708f40800000000000000
+      internalID: 5728714479035667796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_129
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d4d1a4f362413b0800000000000000
+      internalID: -5542763188118008466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_130
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5fbbe78d49c4870800000000000000
+      internalID: 8668467040341456307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_131
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b402b1a7d997fa0800000000000000
+      internalID: -5802433497123501286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_132
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ec33806308abad0800000000000000
+      internalID: -2685693258218877289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_133
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857e85f6f66e0abc0800000000000000
+      internalID: -3773763121452619944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_134
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298ba807ba34d9600800000000000000
+      internalID: 476611539177748626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_135
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd2b61c0d8d80230800000000000000
+      internalID: 3605369892819905979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_136
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307b52d5c4c031a50800000000000000
+      internalID: 6490545010090817283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_137
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325425662d3a89400800000000000000
+      internalID: 331194696666858787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_138
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca480d0bef432ea0800000000000000
+      internalID: -5898783215970661684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_139
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676beed7acd51cd10800000000000000
+      internalID: 2144098021882639990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_140
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3b5d0f24817c010800000000000000
+      internalID: 1208961700759712745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firelord_Idle&Move_141
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38298be7cf51334f0800000000000000
+      internalID: -850311730440924541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Firelord_Idle&Move_0: 8262392270543446049
+      Firelord_Idle&Move_1: -7543459286634824478
+      Firelord_Idle&Move_10: -1817425690142531476
+      Firelord_Idle&Move_100: -4951660513818860829
+      Firelord_Idle&Move_101: 396701523591197952
+      Firelord_Idle&Move_102: 6695434356237067831
+      Firelord_Idle&Move_103: 5987074173094344620
+      Firelord_Idle&Move_104: 6826928431793494272
+      Firelord_Idle&Move_105: 6670100858311329577
+      Firelord_Idle&Move_106: -6258247800318859699
+      Firelord_Idle&Move_107: -2267924533882211916
+      Firelord_Idle&Move_108: 193116959874934096
+      Firelord_Idle&Move_109: 4708204813895340599
+      Firelord_Idle&Move_11: 6896792383282129413
+      Firelord_Idle&Move_110: 2369456783511700791
+      Firelord_Idle&Move_111: -8976662863756252336
+      Firelord_Idle&Move_112: -1900732332116943944
+      Firelord_Idle&Move_113: 4238583259138063592
+      Firelord_Idle&Move_114: -481412382821638867
+      Firelord_Idle&Move_115: 3710485333990586766
+      Firelord_Idle&Move_116: 6919498109339946343
+      Firelord_Idle&Move_117: -923262824179679667
+      Firelord_Idle&Move_118: -3094640466096404916
+      Firelord_Idle&Move_119: 7741753104848183512
+      Firelord_Idle&Move_12: 3950247983244660185
+      Firelord_Idle&Move_120: -4879201952958887674
+      Firelord_Idle&Move_121: 7027339929614619301
+      Firelord_Idle&Move_122: -8341677140549556342
+      Firelord_Idle&Move_123: -1192067268516189556
+      Firelord_Idle&Move_124: -8019118838570504385
+      Firelord_Idle&Move_125: -1923117523393999831
+      Firelord_Idle&Move_126: -4237039368956657991
+      Firelord_Idle&Move_127: -5671094441142943860
+      Firelord_Idle&Move_128: 5728714479035667796
+      Firelord_Idle&Move_129: -5542763188118008466
+      Firelord_Idle&Move_13: -4785321999170310445
+      Firelord_Idle&Move_130: 8668467040341456307
+      Firelord_Idle&Move_131: -5802433497123501286
+      Firelord_Idle&Move_132: -2685693258218877289
+      Firelord_Idle&Move_133: -3773763121452619944
+      Firelord_Idle&Move_134: 476611539177748626
+      Firelord_Idle&Move_135: 3605369892819905979
+      Firelord_Idle&Move_136: 6490545010090817283
+      Firelord_Idle&Move_137: 331194696666858787
+      Firelord_Idle&Move_138: -5898783215970661684
+      Firelord_Idle&Move_139: 2144098021882639990
+      Firelord_Idle&Move_14: 8991810303802306084
+      Firelord_Idle&Move_140: 1208961700759712745
+      Firelord_Idle&Move_141: -850311730440924541
+      Firelord_Idle&Move_15: 1248216454086568339
+      Firelord_Idle&Move_16: -6877003500772171413
+      Firelord_Idle&Move_17: -8143016584721789829
+      Firelord_Idle&Move_18: 590144016490861385
+      Firelord_Idle&Move_19: -1265830475904847586
+      Firelord_Idle&Move_2: -2321809374325446551
+      Firelord_Idle&Move_20: 5268790850812182218
+      Firelord_Idle&Move_21: 8117425400968839703
+      Firelord_Idle&Move_22: 6064363164450706618
+      Firelord_Idle&Move_23: 3415450176331268518
+      Firelord_Idle&Move_24: -8034262086426469627
+      Firelord_Idle&Move_25: -3835621646188716972
+      Firelord_Idle&Move_26: -6819207200608012571
+      Firelord_Idle&Move_27: -5074918107511128033
+      Firelord_Idle&Move_28: 2259760299925491701
+      Firelord_Idle&Move_29: -8465095643151706437
+      Firelord_Idle&Move_3: -4646385197763141356
+      Firelord_Idle&Move_30: -4996344371027875521
+      Firelord_Idle&Move_31: -3667795478656918731
+      Firelord_Idle&Move_32: 8084999846641082720
+      Firelord_Idle&Move_33: -6653376506673847277
+      Firelord_Idle&Move_34: 3578290383853247013
+      Firelord_Idle&Move_35: -4322477238039117597
+      Firelord_Idle&Move_36: -6318232575796188766
+      Firelord_Idle&Move_37: -7885432332939471856
+      Firelord_Idle&Move_38: 9048407835069435795
+      Firelord_Idle&Move_39: -7856864370288005184
+      Firelord_Idle&Move_4: 5350146935724611786
+      Firelord_Idle&Move_40: 2619924592336390834
+      Firelord_Idle&Move_41: 5943190554652645705
+      Firelord_Idle&Move_42: -3557014479431250387
+      Firelord_Idle&Move_43: 7822743279409189984
+      Firelord_Idle&Move_44: 4570947610988874016
+      Firelord_Idle&Move_45: 8833653080937998429
+      Firelord_Idle&Move_46: -1078214960271997517
+      Firelord_Idle&Move_47: -7402849062334340314
+      Firelord_Idle&Move_48: -749896466941607034
+      Firelord_Idle&Move_49: 8205753291411486937
+      Firelord_Idle&Move_5: 6948958769675925939
+      Firelord_Idle&Move_50: 5980911222943659259
+      Firelord_Idle&Move_51: 3599842670239484553
+      Firelord_Idle&Move_52: -5415529767924365612
+      Firelord_Idle&Move_53: 938900893719682224
+      Firelord_Idle&Move_54: -3166478613053661002
+      Firelord_Idle&Move_55: -3398472676025931771
+      Firelord_Idle&Move_56: -7858095496397397356
+      Firelord_Idle&Move_57: 5541228203137875997
+      Firelord_Idle&Move_58: -7988742546611343202
+      Firelord_Idle&Move_59: -3400102094218055179
+      Firelord_Idle&Move_6: -4290738620907708642
+      Firelord_Idle&Move_60: 8166723100396493773
+      Firelord_Idle&Move_61: 697752718694903831
+      Firelord_Idle&Move_62: -5718379643120489179
+      Firelord_Idle&Move_63: 8166156469569280255
+      Firelord_Idle&Move_64: 2402975562553505645
+      Firelord_Idle&Move_65: 5364709924760968508
+      Firelord_Idle&Move_66: 7717911471994370112
+      Firelord_Idle&Move_67: 8408377906944387895
+      Firelord_Idle&Move_68: -2730532163137656064
+      Firelord_Idle&Move_69: 6765523610196721512
+      Firelord_Idle&Move_7: 4363100918769079604
+      Firelord_Idle&Move_70: 9118797043025554174
+      Firelord_Idle&Move_71: 7425125179936127151
+      Firelord_Idle&Move_72: 139528852194197814
+      Firelord_Idle&Move_73: -7760304704244389579
+      Firelord_Idle&Move_74: 5946287606733078701
+      Firelord_Idle&Move_75: -3991895407714046860
+      Firelord_Idle&Move_76: -442426039358123401
+      Firelord_Idle&Move_77: -4990862786219307139
+      Firelord_Idle&Move_78: -246539521457465276
+      Firelord_Idle&Move_79: -4677142175856799630
+      Firelord_Idle&Move_8: -3233018626387853522
+      Firelord_Idle&Move_80: -3102781574299050382
+      Firelord_Idle&Move_81: 7932470633326764833
+      Firelord_Idle&Move_82: -3388393712907679758
+      Firelord_Idle&Move_83: 4768163505728098593
+      Firelord_Idle&Move_84: 3269704454508827575
+      Firelord_Idle&Move_85: 6284962297351268750
+      Firelord_Idle&Move_86: 2136678899949431997
+      Firelord_Idle&Move_87: -7127387951510430780
+      Firelord_Idle&Move_88: -5129607491075428672
+      Firelord_Idle&Move_89: 2884086979151961744
+      Firelord_Idle&Move_9: 4096958863894398405
+      Firelord_Idle&Move_90: 5516368787742205000
+      Firelord_Idle&Move_91: -5031963157787128111
+      Firelord_Idle&Move_92: 439797131496419303
+      Firelord_Idle&Move_93: -776796503192579389
+      Firelord_Idle&Move_94: -3769921095392231017
+      Firelord_Idle&Move_95: 3785636398300344546
+      Firelord_Idle&Move_96: -6757454119499629742
+      Firelord_Idle&Move_97: -994901748164096167
+      Firelord_Idle&Move_98: -4469514514230874266
+      Firelord_Idle&Move_99: 3510401586877128900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

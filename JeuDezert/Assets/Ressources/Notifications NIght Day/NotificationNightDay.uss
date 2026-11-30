@@ -1,0 +1,9 @@
+:root {
+}
+
+.middle {
+    position: absolute;
+    top: 30%;
+    left: 21%;
+    width: auto;
+}
