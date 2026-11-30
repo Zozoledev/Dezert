@@ -49,6 +49,8 @@ Pour éviter toute confusion, les ressources sont divisées en deux catégories 
 
 ---
 
-## 👥 Crédits
+## 🎨 Assets Utilisés / Crédit
 
-* **Développement & Game Design :** [Ton Pseudo]
+L'ensemble des ressources graphiques, sonores et autres assets utilisés pour le développement de ce projet est répertorié et accessible sur notre page dédiée :
+
+* 👉 **[Liste complète des assets sur Notion](https://app.notion.com/p/Utiliser-3604ad6632a1807bac19cc2640de8548?source=copy_link)**
